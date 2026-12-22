@@ -496,7 +496,7 @@
     .line 27
     .line 28
     .line 29
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 30
     invoke-virtual {p0}, Landroidx/fragment/app/f;->w()Landroidx/fragment/app/k;

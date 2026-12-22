@@ -97,7 +97,7 @@
     invoke-direct {p0}, LOd/j;-><init>()V
 
     .line 3
-    new-instance v0, Lorg/openjsse/net/ssl/OpenJSSE;
+    const/4 v0, 0x0
 
     invoke-direct {v0}, Lorg/openjsse/net/ssl/OpenJSSE;-><init>()V
 

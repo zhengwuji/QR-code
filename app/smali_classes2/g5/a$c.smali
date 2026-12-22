@@ -318,7 +318,7 @@
     .line 14
     .line 15
     .line 16
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 17
     iget-object v1, p0, Lg5/a$c;->a:Landroid/content/Context;

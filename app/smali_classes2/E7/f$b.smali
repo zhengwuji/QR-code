@@ -85,7 +85,7 @@
 
     .line 2
     .line 3
-    iget p0, p0, Le7/f$c;->b:I
+    const/4 p0, 0x0
 
     .line 4
     .line 5
@@ -93,7 +93,7 @@
 
     .line 6
     .line 7
-    iget p1, p1, Le7/f$c;->b:I
+    const/4 p1, 0x0
 
     .line 8
     .line 9

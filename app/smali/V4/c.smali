@@ -84,14 +84,14 @@
     .line 26
     .line 27
     .line 28
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 29
 
     .line 30
     .line 31
     .line 32
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 33
     invoke-static {p1, v0}, LS4/b;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
@@ -110,14 +110,14 @@
     .line 40
     .line 41
     .line 42
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 43
 
     .line 44
     .line 45
     .line 46
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 47
     invoke-static {p1, p2}, LS4/b;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
@@ -143,7 +143,7 @@
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 5
     if-eqz v0, :cond_0
@@ -154,21 +154,21 @@
     .line 8
     .line 9
     .line 10
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 11
 
     .line 12
     .line 13
     .line 14
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 15
     goto :goto_0
 
     .line 16
     :cond_0
-    new-instance v0, Lcom/bytedance/sdk/component/sf/pcc/vh$pcc;
+    const/4 v0, 0x0
 
     .line 17
     .line 18
@@ -189,7 +189,7 @@
     .line 26
     .line 27
     .line 28
-    move-result v1
+    const/4 v1, 0x0
 
     .line 29
     int-to-long v1, v1
@@ -203,7 +203,7 @@
     .line 33
     .line 34
     .line 35
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 36
     iget-object v2, p0, LV4/c;->b:Lcom/bykv/vk/openvk/pcc/pcc/pcc/gm/a;
@@ -214,7 +214,7 @@
     .line 39
     .line 40
     .line 41
-    move-result v2
+    const/4 v2, 0x0
 
     .line 42
     int-to-long v4, v2
@@ -224,7 +224,7 @@
     .line 44
     .line 45
     .line 46
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 47
     iget-object v2, p0, LV4/c;->b:Lcom/bykv/vk/openvk/pcc/pcc/pcc/gm/a;
@@ -235,7 +235,7 @@
     .line 50
     .line 51
     .line 52
-    move-result v2
+    const/4 v2, 0x0
 
     .line 53
     int-to-long v4, v2
@@ -249,10 +249,10 @@
     .line 58
     .line 59
     .line 60
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 61
-    new-instance v1, Lcom/bytedance/sdk/component/sf/pcc/tmg$pcc;
+    const/4 v1, 0x0
 
     .line 62
     .line 63
@@ -280,7 +280,7 @@
     .line 75
     .line 76
     .line 77
-    move-result v4
+    const/4 v4, 0x0
 
     .line 78
     iget-object v5, p0, LV4/c;->b:Lcom/bykv/vk/openvk/pcc/pcc/pcc/gm/a;
@@ -291,7 +291,7 @@
     .line 81
     .line 82
     .line 83
-    move-result v5
+    const/4 v5, 0x0
 
     .line 84
     iget-object v6, p0, LV4/c;->b:Lcom/bykv/vk/openvk/pcc/pcc/pcc/gm/a;
@@ -302,7 +302,7 @@
     .line 87
     .line 88
     .line 89
-    move-result v6
+    const/4 v6, 0x0
 
     .line 90
     if-lez v6, :cond_2
@@ -320,7 +320,7 @@
     .line 96
     .line 97
     .line 98
-    move-result-wide v9
+    const-wide/16 v9, 0x0
 
     .line 99
     cmp-long v7, v7, v9
@@ -351,7 +351,7 @@
     .line 109
     .line 110
     .line 111
-    move-result-object v6
+    const/4 v6, 0x0
 
     .line 112
     const/4 v7, 0x6
@@ -408,7 +408,7 @@
     .line 140
     .line 141
     .line 142
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 143
     iget-object v5, p0, LV4/c;->b:Lcom/bykv/vk/openvk/pcc/pcc/pcc/gm/a;
@@ -419,21 +419,21 @@
     .line 146
     .line 147
     .line 148
-    move-result-object v5
+    const/4 v5, 0x0
 
     .line 149
 
     .line 150
     .line 151
     .line 152
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 153
 
     .line 154
     .line 155
     .line 156
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 157
 
@@ -480,7 +480,7 @@
     .line 180
     .line 181
     .line 182
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 183
     iget-object v5, p0, LV4/c;->b:Lcom/bykv/vk/openvk/pcc/pcc/pcc/gm/a;
@@ -491,21 +491,21 @@
     .line 186
     .line 187
     .line 188
-    move-result-object v5
+    const/4 v5, 0x0
 
     .line 189
 
     .line 190
     .line 191
     .line 192
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 193
 
     .line 194
     .line 195
     .line 196
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 197
 
@@ -517,14 +517,14 @@
     .line 201
     .line 202
     .line 203
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 204
 
     .line 205
     .line 206
     .line 207
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 208
     new-instance v1, LV4/c$a;
@@ -970,7 +970,7 @@
     .line 14
     .line 15
     .line 16
-    move-result v0
+    const/4 v0, 0x0
 
     .line 17
     const/4 v2, 0x0
@@ -1000,7 +1000,7 @@
     .line 29
     .line 30
     .line 31
-    move-result v0
+    const/4 v0, 0x0
 
     .line 32
     int-to-long v5, v0
@@ -1026,7 +1026,7 @@
     .line 41
     .line 42
     .line 43
-    move-result v0
+    const/4 v0, 0x0
 
     .line 44
     if-lez v0, :cond_2
@@ -1053,7 +1053,7 @@
     .line 55
     .line 56
     .line 57
-    move-result v0
+    const/4 v0, 0x0
 
     .line 58
     int-to-long v5, v0

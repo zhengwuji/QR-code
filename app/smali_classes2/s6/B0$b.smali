@@ -95,157 +95,157 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    iget-object v0, p1, Ls6/B0;->a:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->a:Ljava/lang/CharSequence;
 
     .line 5
-    iget-object v0, p1, Ls6/B0;->b:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->b:Ljava/lang/CharSequence;
 
     .line 6
-    iget-object v0, p1, Ls6/B0;->c:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->c:Ljava/lang/CharSequence;
 
     .line 7
-    iget-object v0, p1, Ls6/B0;->d:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->d:Ljava/lang/CharSequence;
 
     .line 8
-    iget-object v0, p1, Ls6/B0;->e:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->e:Ljava/lang/CharSequence;
 
     .line 9
-    iget-object v0, p1, Ls6/B0;->f:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->f:Ljava/lang/CharSequence;
 
     .line 10
-    iget-object v0, p1, Ls6/B0;->g:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->g:Ljava/lang/CharSequence;
 
     .line 11
-    iget-object v0, p1, Ls6/B0;->h:Ls6/X0;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->h:Ls6/X0;
 
     .line 12
-    iget-object v0, p1, Ls6/B0;->i:Ls6/X0;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->i:Ls6/X0;
 
     .line 13
-    iget-object v0, p1, Ls6/B0;->j:[B
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->j:[B
 
     .line 14
-    iget-object v0, p1, Ls6/B0;->k:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->k:Ljava/lang/Integer;
 
     .line 15
-    iget-object v0, p1, Ls6/B0;->l:Landroid/net/Uri;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->l:Landroid/net/Uri;
 
     .line 16
-    iget-object v0, p1, Ls6/B0;->m:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->m:Ljava/lang/Integer;
 
     .line 17
-    iget-object v0, p1, Ls6/B0;->n:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->n:Ljava/lang/Integer;
 
     .line 18
-    iget-object v0, p1, Ls6/B0;->o:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->o:Ljava/lang/Integer;
 
     .line 19
-    iget-object v0, p1, Ls6/B0;->p:Ljava/lang/Boolean;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->p:Ljava/lang/Boolean;
 
     .line 20
-    iget-object v0, p1, Ls6/B0;->r:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->q:Ljava/lang/Integer;
 
     .line 21
-    iget-object v0, p1, Ls6/B0;->s:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->r:Ljava/lang/Integer;
 
     .line 22
-    iget-object v0, p1, Ls6/B0;->t:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->s:Ljava/lang/Integer;
 
     .line 23
-    iget-object v0, p1, Ls6/B0;->u:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->t:Ljava/lang/Integer;
 
     .line 24
-    iget-object v0, p1, Ls6/B0;->v:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->u:Ljava/lang/Integer;
 
     .line 25
-    iget-object v0, p1, Ls6/B0;->w:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->v:Ljava/lang/Integer;
 
     .line 26
-    iget-object v0, p1, Ls6/B0;->x:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->w:Ljava/lang/CharSequence;
 
     .line 27
-    iget-object v0, p1, Ls6/B0;->y:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->x:Ljava/lang/CharSequence;
 
     .line 28
-    iget-object v0, p1, Ls6/B0;->z:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->y:Ljava/lang/CharSequence;
 
     .line 29
-    iget-object v0, p1, Ls6/B0;->A:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->z:Ljava/lang/Integer;
 
     .line 30
-    iget-object v0, p1, Ls6/B0;->B:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->A:Ljava/lang/Integer;
 
     .line 31
-    iget-object v0, p1, Ls6/B0;->C:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->B:Ljava/lang/CharSequence;
 
     .line 32
-    iget-object v0, p1, Ls6/B0;->D:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->C:Ljava/lang/CharSequence;
 
     .line 33
-    iget-object v0, p1, Ls6/B0;->E:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     iput-object v0, p0, Ls6/B0$b;->D:Ljava/lang/CharSequence;
 
     .line 34
-    iget-object p1, p1, Ls6/B0;->F:Landroid/os/Bundle;
+    const/4 p1, 0x0
 
     iput-object p1, p0, Ls6/B0$b;->E:Landroid/os/Bundle;
 
@@ -608,7 +608,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Ls6/B0;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -743,7 +743,7 @@
     .line 4
     .line 5
     :cond_0
-    iget-object v0, p1, Ls6/B0;->a:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 6
     .line 7
@@ -757,7 +757,7 @@
     .line 11
     .line 12
     :cond_1
-    iget-object v0, p1, Ls6/B0;->b:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 13
     .line 14
@@ -771,7 +771,7 @@
     .line 18
     .line 19
     :cond_2
-    iget-object v0, p1, Ls6/B0;->c:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 20
     .line 21
@@ -785,7 +785,7 @@
     .line 25
     .line 26
     :cond_3
-    iget-object v0, p1, Ls6/B0;->d:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 27
     .line 28
@@ -799,7 +799,7 @@
     .line 32
     .line 33
     :cond_4
-    iget-object v0, p1, Ls6/B0;->e:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 34
     .line 35
@@ -813,7 +813,7 @@
     .line 39
     .line 40
     :cond_5
-    iget-object v0, p1, Ls6/B0;->f:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 41
     .line 42
@@ -827,7 +827,7 @@
     .line 46
     .line 47
     :cond_6
-    iget-object v0, p1, Ls6/B0;->g:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 48
     .line 49
@@ -841,7 +841,7 @@
     .line 53
     .line 54
     :cond_7
-    iget-object v0, p1, Ls6/B0;->h:Ls6/X0;
+    const/4 v0, 0x0
 
     .line 55
     .line 56
@@ -855,7 +855,7 @@
     .line 60
     .line 61
     :cond_8
-    iget-object v0, p1, Ls6/B0;->i:Ls6/X0;
+    const/4 v0, 0x0
 
     .line 62
     .line 63
@@ -869,7 +869,7 @@
     .line 67
     .line 68
     :cond_9
-    iget-object v0, p1, Ls6/B0;->j:[B
+    const/4 v0, 0x0
 
     .line 69
     .line 70
@@ -877,7 +877,7 @@
 
     .line 71
     .line 72
-    iget-object v1, p1, Ls6/B0;->k:Ljava/lang/Integer;
+    const/4 v1, 0x0
 
     .line 73
     .line 74
@@ -887,7 +887,7 @@
     .line 76
     .line 77
     :cond_a
-    iget-object v0, p1, Ls6/B0;->l:Landroid/net/Uri;
+    const/4 v0, 0x0
 
     .line 78
     .line 79
@@ -901,7 +901,7 @@
     .line 83
     .line 84
     :cond_b
-    iget-object v0, p1, Ls6/B0;->m:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 85
     .line 86
@@ -915,7 +915,7 @@
     .line 90
     .line 91
     :cond_c
-    iget-object v0, p1, Ls6/B0;->n:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 92
     .line 93
@@ -929,7 +929,7 @@
     .line 97
     .line 98
     :cond_d
-    iget-object v0, p1, Ls6/B0;->o:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 99
     .line 100
@@ -943,7 +943,7 @@
     .line 104
     .line 105
     :cond_e
-    iget-object v0, p1, Ls6/B0;->p:Ljava/lang/Boolean;
+    const/4 v0, 0x0
 
     .line 106
     .line 107
@@ -957,7 +957,7 @@
     .line 111
     .line 112
     :cond_f
-    iget-object v0, p1, Ls6/B0;->q:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 113
     .line 114
@@ -971,7 +971,7 @@
     .line 118
     .line 119
     :cond_10
-    iget-object v0, p1, Ls6/B0;->r:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 120
     .line 121
@@ -985,7 +985,7 @@
     .line 125
     .line 126
     :cond_11
-    iget-object v0, p1, Ls6/B0;->s:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 127
     .line 128
@@ -999,7 +999,7 @@
     .line 132
     .line 133
     :cond_12
-    iget-object v0, p1, Ls6/B0;->t:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 134
     .line 135
@@ -1013,7 +1013,7 @@
     .line 139
     .line 140
     :cond_13
-    iget-object v0, p1, Ls6/B0;->u:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 141
     .line 142
@@ -1027,7 +1027,7 @@
     .line 146
     .line 147
     :cond_14
-    iget-object v0, p1, Ls6/B0;->v:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 148
     .line 149
@@ -1041,7 +1041,7 @@
     .line 153
     .line 154
     :cond_15
-    iget-object v0, p1, Ls6/B0;->w:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 155
     .line 156
@@ -1055,7 +1055,7 @@
     .line 160
     .line 161
     :cond_16
-    iget-object v0, p1, Ls6/B0;->x:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 162
     .line 163
@@ -1069,7 +1069,7 @@
     .line 167
     .line 168
     :cond_17
-    iget-object v0, p1, Ls6/B0;->y:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 169
     .line 170
@@ -1083,7 +1083,7 @@
     .line 174
     .line 175
     :cond_18
-    iget-object v0, p1, Ls6/B0;->z:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 176
     .line 177
@@ -1097,7 +1097,7 @@
     .line 181
     .line 182
     :cond_19
-    iget-object v0, p1, Ls6/B0;->A:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 183
     .line 184
@@ -1111,7 +1111,7 @@
     .line 188
     .line 189
     :cond_1a
-    iget-object v0, p1, Ls6/B0;->B:Ljava/lang/Integer;
+    const/4 v0, 0x0
 
     .line 190
     .line 191
@@ -1125,7 +1125,7 @@
     .line 195
     .line 196
     :cond_1b
-    iget-object v0, p1, Ls6/B0;->C:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 197
     .line 198
@@ -1139,7 +1139,7 @@
     .line 202
     .line 203
     :cond_1c
-    iget-object v0, p1, Ls6/B0;->D:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 204
     .line 205
@@ -1153,7 +1153,7 @@
     .line 209
     .line 210
     :cond_1d
-    iget-object v0, p1, Ls6/B0;->E:Ljava/lang/CharSequence;
+    const/4 v0, 0x0
 
     .line 211
     .line 212
@@ -1167,7 +1167,7 @@
     .line 216
     .line 217
     :cond_1e
-    iget-object p1, p1, Ls6/B0;->F:Landroid/os/Bundle;
+    const/4 p1, 0x0
 
     .line 218
     .line 219

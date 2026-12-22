@@ -1,3 +1,17 @@
+# 自动编译并发布 APK (Build & Release)
+#
+# v5 工程清理后的构建说明：
+# - 主构建目录为 apktool 工程 `app/`（包含 AndroidManifest.xml、res/、smali*/ 等）。
+# - 未来仓库会同时包含 `qrfix_src/`（注入 smali 的 Java 源码与离线构建脚本），
+#   该目录仅用于源码留存与人工复现，不参与本工作流的 apktool 编译流程。
+# - 主构建命令保持 `apktool b -f -j 4 app -o <out>.apk --use-aapt2` 不变。
+# - 签名安全策略：
+#   1) 配置了 KEYSTORE_BASE64 时，必须同时配置 KEYSTORE_PASSWORD / KEY_ALIAS / KEY_PASSWORD，
+#      已移除硬编码默认密码兜底，任一缺失立即失败退出。
+#   2) 未配置 Release Keystore Secret 时，只有手动触发并在 workflow_dispatch 中显式勾选
+#      `allow_debug_sign` 才允许使用 Debug Key 签名；否则立即失败退出，避免推送分支
+#      意外产出 Debug 签名的发布包。
+
 name: 自动编译并发布 APK (Build & Release)
 
 on:
@@ -10,6 +24,12 @@ on:
       - '.gitignore'
       - 'docs/**'
   workflow_dispatch:
+    inputs:
+      allow_debug_sign:
+        description: '未配置 Release Keystore Secret 时，是否允许使用 Debug Key 签名（默认禁止）'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -43,9 +63,12 @@ jobs:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          ALLOW_DEBUG_SIGN: ${{ inputs.allow_debug_sign }}
         run: |
+          set -euo pipefail
+
           echo "=== 正在编译 Fixed 版 APK ==="
-          java -jar tools-bin/apktool.jar b app -o build_fixed_raw.apk --use-aapt2
+          java -jar tools-bin/apktool.jar b -f -j 4 app -o build_fixed_raw.apk --use-aapt2
 
           echo "=== 正在准备 Offline 变体 ==="
           cp -r app app_offline
@@ -53,22 +76,30 @@ jobs:
           sed -i '/android.permission.ACCESS_NETWORK_STATE/d' app_offline/AndroidManifest.xml
 
           echo "=== 正在编译 Offline 版 APK ==="
-          java -jar tools-bin/apktool.jar b app_offline -o build_offline_raw.apk --use-aapt2
+          java -jar tools-bin/apktool.jar b -f -j 4 app_offline -o build_offline_raw.apk --use-aapt2
           rm -rf app_offline
 
           echo "=== 正在签名 APK ==="
-          if [ -n "$KEYSTORE_BASE64" ]; then
+          if [ -n "${KEYSTORE_BASE64:-}" ]; then
             echo "检测到 Release Keystore Secret，执行正式签名..."
-            echo "$KEYSTORE_BASE64" | base64 -d > release.keystore
-            KS_PASS="${KEYSTORE_PASSWORD:-qrscanner2026}"
-            KS_ALIAS="${KEY_ALIAS:-qrscanner}"
-            KEY_PASS="${KEY_PASSWORD:-qrscanner2026}"
 
-            java -jar tools-bin/uber-apk-signer.jar -a build_fixed_raw.apk -o out_fixed --ks release.keystore --ksAlias "$KS_ALIAS" --ksPass "$KS_PASS" --ksKeyPass "$KEY_PASS"
-            java -jar tools-bin/uber-apk-signer.jar -a build_offline_raw.apk -o out_offline --ks release.keystore --ksAlias "$KS_ALIAS" --ksPass "$KS_PASS" --ksKeyPass "$KEY_PASS"
+            if [ -z "${KEYSTORE_PASSWORD:-}" ] || [ -z "${KEY_ALIAS:-}" ] || [ -z "${KEY_PASSWORD:-}" ]; then
+              echo "::error::已配置 KEYSTORE_BASE64，但 KEYSTORE_PASSWORD / KEY_ALIAS / KEY_PASSWORD 存在缺失；已禁用硬编码默认凭据，拒绝继续签名。"
+              exit 1
+            fi
+
+            echo "$KEYSTORE_BASE64" | base64 -d > release.keystore
+            java -jar tools-bin/uber-apk-signer.jar -a build_fixed_raw.apk -o out_fixed --ks release.keystore --ksAlias "$KEY_ALIAS" --ksPass "$KEYSTORE_PASSWORD" --ksKeyPass "$KEY_PASSWORD"
+            java -jar tools-bin/uber-apk-signer.jar -a build_offline_raw.apk -o out_offline --ks release.keystore --ksAlias "$KEY_ALIAS" --ksPass "$KEYSTORE_PASSWORD" --ksKeyPass "$KEY_PASSWORD"
             rm -f release.keystore
           else
-            echo "未配置 Keystore Secret，使用 Debug Key 签名..."
+            ALLOW_DEBUG_SIGN_LC="$(printf '%s' "${ALLOW_DEBUG_SIGN:-false}" | tr '[:upper:]' '[:lower:]')"
+            if [ "$ALLOW_DEBUG_SIGN_LC" != "true" ]; then
+              echo "::error::未配置 Release Keystore Secret，且未在 workflow_dispatch 中显式勾选 allow_debug_sign；拒绝使用 Debug Key 签名产物。"
+              exit 1
+            fi
+
+            echo "未配置 Keystore Secret，且已显式允许 allow_debug_sign=true，使用 Debug Key 签名..."
             java -jar tools-bin/uber-apk-signer.jar -a build_fixed_raw.apk -o out_fixed --allowResign
             java -jar tools-bin/uber-apk-signer.jar -a build_offline_raw.apk -o out_offline --allowResign
           fi
@@ -106,7 +137,7 @@ jobs:
             ## 二维码条码扫描器 2.7.6 终极增强版
 
             > **构建版本**：`${{ steps.release_meta.outputs.tag_name }}`
-            > **触发提交**：`${{ github.sha }}`
+            > **触发提交**：${{ github.sha }}
             > **构建时间**：${{ steps.release_meta.outputs.release_date }} (UTC)
 
             ### 双版本产物说明
@@ -123,4 +154,6 @@ jobs:
             7. **连续扫码模式**：长按扫码控制栏开启连续扫码，1500ms 防抖，识别即入库并不中断相机取景。
             8. **相册批量选图**：启用 `EXTRA_ALLOW_MULTIPLE`，支持相册批量多选图片识图。
             9. **深色模式适配**：升级至 DayNight 主题，新增 night 颜色配置，随系统夜间模式自适应。
-            10. **延续核心修复基线**：修复真实扫码自杀闪退、修复 Photo Picker `content://` 流读取、保留 4281 个语义化去混淆类维护工程。
+            10. **桌面小组件（AppWidget）**：新增「扫码 / 剪贴板生码」桌面小组件，支持浅色与深色卡片样式。
+            11. **v5 残留清理与 CI 加固**：清理无引用的广告/评分/反馈残留资源；CI 移除硬编码签名默认密码，未配置 Release Keystore 时默认拒绝签名，仅手动触发并勾选 `allow_debug_sign` 才允许 Debug 签名。
+            12. **延续核心修复基线**：修复真实扫码自杀闪退、修复 Photo Picker `content://` 流读取、保留 4281 个语义化去混淆类维护工程。

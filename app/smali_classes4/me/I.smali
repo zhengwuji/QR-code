@@ -1413,7 +1413,7 @@
 
     .line 6
     .line 7
-    new-instance p1, Lde/h;
+    const/4 p1, 0x0
 
     .line 8
     .line 9

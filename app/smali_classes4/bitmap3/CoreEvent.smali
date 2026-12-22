@@ -339,7 +339,7 @@
     .line 112
     .line 113
     .line 114
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 115
     new-instance v2, Ljava/lang/StringBuilder;

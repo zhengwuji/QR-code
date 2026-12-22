@@ -171,7 +171,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, Lcom/google/firebase/remoteconfig/internal/f$b;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -540,7 +540,7 @@
     .line 28
     .line 29
     .line 30
-    new-instance v2, Lcom/google/firebase/remoteconfig/internal/c;
+    const/4 v2, 0x0
 
     .line 31
     .line 32
@@ -792,7 +792,7 @@
 
     .line 2
     .line 3
-    new-instance v1, Lcom/google/firebase/remoteconfig/internal/d;
+    const/4 v1, 0x0
 
     .line 4
     .line 5
@@ -813,7 +813,7 @@
 
     .line 13
     .line 14
-    new-instance v2, Lcom/google/firebase/remoteconfig/internal/e;
+    const/4 v2, 0x0
 
     .line 15
     .line 16

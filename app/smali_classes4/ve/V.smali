@@ -6019,6 +6019,8 @@
     .line 221
     invoke-direct {p0, v0}, Lve/V;->T3(Landroid/widget/SeekBar;)V
 
+    invoke-static {p1}, Lqrfix/ScanOverlayManager;->attachToScanFragment(Landroid/view/View;)V
+
     .line 222
     .line 223
     .line 224
@@ -6250,7 +6252,7 @@
 
     if-eqz v1, :cond_normal_k3
 
-    invoke-static {}, Lqrfix/ContinuousScanHelper;->shouldProcessScan()Z
+    invoke-static {v0, p1}, Lqrfix/ContinuousScanHelper;->shouldProcessPayload(Landroid/content/Context;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -6270,23 +6272,8 @@
     invoke-virtual {v1}, Lp5/c;->e()V
 
     :cond_skip_h0
-    invoke-static {v0, p1}, Lqrfix/ContinuousScanHelper;->savePayloadToHistory(Landroid/content/Context;Lscan4/ScanResultPayload;)V
+    invoke-static {v0, p1}, Lqrfix/ContinuousScanHelper;->savePayloadToHistory(Landroid/content/Context;Ljava/lang/Object;)V
 
-    invoke-virtual {p1}, Lscan4/ScanResultPayload;->f()Ljava/lang/String;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_skip_msg
-
-    const/4 v2, 0x0
-
-    invoke-static {v0, v1, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/widget/Toast;->show()V
-
-    :cond_skip_msg
     invoke-direct {p0}, Lve/V;->b3()V
 
     invoke-direct {p0}, Lve/V;->M3()V

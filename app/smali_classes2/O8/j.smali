@@ -33,7 +33,7 @@
     .line 4
     .line 5
     .line 6
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 7
     return-object p1

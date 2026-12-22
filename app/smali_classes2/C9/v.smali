@@ -47,7 +47,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, LC9/u;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -362,7 +362,7 @@
 
     .line 108
     .line 109
-    new-instance v5, LC9/u;
+    const/4 v5, 0x0
 
     .line 110
     .line 111
@@ -487,7 +487,6 @@
     move-object v1, v0
 
     .line 31
-    check-cast v1, LC9/u;
 
     .line 32
     .line 33
@@ -511,7 +510,6 @@
 
     .line 41
     :goto_0
-    check-cast v0, LC9/u;
 
     .line 42
     .line 43

@@ -39,7 +39,7 @@
 
     .line 7
     .line 8
-    new-instance p1, Lcom/google/firebase/analytics/connector/internal/e;
+    const/4 p1, 0x0
 
     .line 9
     .line 10

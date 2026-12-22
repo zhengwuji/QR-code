@@ -35,7 +35,7 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lbasic2/NOPLoggerFactory;
+    const/4 v0, 0x0
 
     .line 5
     .line 6
@@ -48,7 +48,7 @@
 
     .line 10
     .line 11
-    new-instance v0, Lbasic2/BasicMarkerFactory;
+    const/4 v0, 0x0
 
     .line 12
     .line 13
@@ -61,7 +61,7 @@
 
     .line 17
     .line 18
-    new-instance v0, Lbasic2/NOPMDCAdapter;
+    const/4 v0, 0x0
 
     .line 19
     .line 20

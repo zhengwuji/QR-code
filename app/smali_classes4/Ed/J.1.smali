@@ -154,7 +154,7 @@
     .line 24
     .line 25
     .line 26
-    move-result v0
+    const/4 v0, 0x0
 
     .line 27
     if-lez v0, :cond_0
@@ -426,7 +426,7 @@
     .line 61
     .line 62
     .line 63
-    move-result v8
+    const/4 v8, 0x0
 
     .line 64
     if-lez v8, :cond_6
@@ -452,7 +452,7 @@
     .line 74
     .line 75
     .line 76
-    move-result v8
+    const/4 v8, 0x0
 
     .line 77
     if-lez v8, :cond_6
@@ -498,7 +498,7 @@
     .line 95
     .line 96
     .line 97
-    move-result v2
+    const/4 v2, 0x0
 
     .line 98
     if-gez v2, :cond_7
@@ -1064,7 +1064,7 @@
     .line 25
     .line 26
     .line 27
-    move-result v0
+    const/4 v0, 0x0
 
     .line 28
     if-lez v0, :cond_0

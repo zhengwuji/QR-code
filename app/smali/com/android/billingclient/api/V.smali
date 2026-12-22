@@ -28,7 +28,7 @@
     .line 8
     .line 9
     .line 10
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 11
     sget-object v0, Lcom/google/android/datatransport/cct/a;->g:Lcom/google/android/datatransport/cct/a;
@@ -39,7 +39,7 @@
     .line 14
     .line 15
     .line 16
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 17
     const-string v0, "PLAY_BILLING_LIBRARY"

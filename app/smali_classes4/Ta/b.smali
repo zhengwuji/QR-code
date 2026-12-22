@@ -41,7 +41,7 @@
     invoke-direct {p0, p1, p2, p3}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 4
-    new-instance p2, Lcom/my/target/y2;
+    const/4 p2, 0x0
 
     invoke-direct {p2, p1}, Lcom/my/target/y2;-><init>(Landroid/content/Context;)V
 

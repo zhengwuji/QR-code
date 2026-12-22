@@ -92,7 +92,7 @@
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 5
     iget-object v1, p0, Lqrcodereader/barcodescanner/scan/qrscanner/page/MainActivity$g;->a:Lqrcodereader/barcodescanner/scan/qrscanner/page/MainActivity;
@@ -123,7 +123,7 @@
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 5
     iget-object v1, p0, Lqrcodereader/barcodescanner/scan/qrscanner/page/MainActivity$g;->a:Lqrcodereader/barcodescanner/scan/qrscanner/page/MainActivity;
@@ -134,7 +134,7 @@
     .line 8
     .line 9
     .line 10
-    move-result v0
+    const/4 v0, 0x0
 
     .line 11
     if-eqz v0, :cond_0
@@ -145,7 +145,7 @@
     .line 14
     .line 15
     .line 16
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 17
     sget v1, Lce/e;->d2:I

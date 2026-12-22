@@ -862,7 +862,7 @@
     move-result-object p1
 
     .line 25
-    sget-object v0, Lcom/google/android/gms/ads/internal/client/m2;->CREATOR:Landroid/os/Parcelable$Creator;
+    const/4 v0, 0x0
 
     .line 26
     .line 27

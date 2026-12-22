@@ -39,7 +39,7 @@
 
     .line 7
     .line 8
-    sget-object v0, Li7/t$a;->a:Li7/t$a;
+    const/4 v0, 0x0
 
     .line 9
     .line 10

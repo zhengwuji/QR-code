@@ -61,7 +61,7 @@
     .end annotation
 
     .line 1
-    instance-of v0, p2, LC9/s$a$a;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -72,11 +72,10 @@
     move-object v0, p2
 
     .line 6
-    check-cast v0, LC9/s$a$a;
 
     .line 7
     .line 8
-    iget v1, v0, LC9/s$a$a;->d:I
+    const/4 v1, 0x0
 
     .line 9
     .line 10
@@ -95,7 +94,6 @@
     sub-int/2addr v1, v2
 
     .line 17
-    iput v1, v0, LC9/s$a$a;->d:I
 
     .line 18
     .line 19
@@ -103,7 +101,7 @@
 
     .line 20
     :cond_0
-    new-instance v0, LC9/s$a$a;
+    const/4 v0, 0x0
 
     .line 21
     .line 22
@@ -113,7 +111,7 @@
     .line 24
     .line 25
     :goto_0
-    iget-object p2, v0, LC9/s$a$a;->b:Ljava/lang/Object;
+    const/4 p2, 0x0
 
     .line 26
     .line 27
@@ -125,7 +123,7 @@
     move-result-object v1
 
     .line 31
-    iget v2, v0, LC9/s$a$a;->d:I
+    const/4 v2, 0x0
 
     .line 32
     .line 33
@@ -155,7 +153,7 @@
 
     .line 44
     .line 45
-    iget-object p1, v0, LC9/s$a$a;->a:Ljava/lang/Object;
+    const/4 p1, 0x0
 
     .line 46
     .line 47
@@ -199,7 +197,7 @@
 
     .line 63
     :cond_2
-    iget-object p1, v0, LC9/s$a$a;->a:Ljava/lang/Object;
+    const/4 p1, 0x0
 
     .line 64
     .line 65
@@ -252,11 +250,9 @@
     .line 84
     .line 85
     .line 86
-    iput-object p1, v0, LC9/s$a$a;->a:Ljava/lang/Object;
 
     .line 87
     .line 88
-    iput v6, v0, LC9/s$a$a;->d:I
 
     .line 89
     .line 90
@@ -285,7 +281,7 @@
     .line 100
     .line 101
     .line 102
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 103
     const-string v2, "{\n          firebaseInst\u2026).await().token\n        }"
@@ -346,11 +342,9 @@
     .line 126
     .line 127
     .line 128
-    iput-object p1, v0, LC9/s$a$a;->a:Ljava/lang/Object;
 
     .line 129
     .line 130
-    iput v5, v0, LC9/s$a$a;->d:I
 
     .line 131
     .line 132

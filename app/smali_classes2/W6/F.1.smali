@@ -61,7 +61,7 @@
     .line 5
     .line 6
     .line 7
-    sget-object v0, Ls6/i;->b:Ljava/util/UUID;
+    const/4 v0, 0x0
 
     .line 8
     .line 9
@@ -117,7 +117,7 @@
 
     .line 34
     .line 35
-    sget-object v1, Ls6/i;->d:Ljava/util/UUID;
+    const/4 v1, 0x0
 
     .line 36
     .line 37
@@ -178,7 +178,7 @@
     move-exception p0
 
     .line 8
-    new-instance v0, Lw6/K;
+    const/4 v0, 0x0
 
     .line 9
     .line 10
@@ -197,7 +197,7 @@
     move-exception p0
 
     .line 16
-    new-instance v0, Lw6/K;
+    const/4 v0, 0x0
 
     .line 17
     .line 18
@@ -280,7 +280,7 @@
     .line 31
     .line 32
     .line 33
-    new-instance p0, Lw6/z;
+    const/4 p0, 0x0
 
     .line 34
     .line 35
@@ -677,7 +677,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Ls6/i;->c:Ljava/util/UUID;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -712,7 +712,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Ls6/i;->e:Ljava/util/UUID;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -777,7 +777,7 @@
 
     .line 30
     .line 31
-    sget-object v1, Ls6/i;->d:Ljava/util/UUID;
+    const/4 v1, 0x0
 
     .line 32
     .line 33
@@ -930,7 +930,7 @@
 
     .line 6
     .line 7
-    sget-object v0, Ls6/i;->c:Ljava/util/UUID;
+    const/4 v0, 0x0
 
     .line 8
     .line 9
@@ -1006,7 +1006,7 @@
 
     .line 6
     .line 7
-    sget-object v0, Ls6/i;->c:Ljava/util/UUID;
+    const/4 v0, 0x0
 
     .line 8
     .line 9
@@ -1022,7 +1022,7 @@
 
     .line 14
     .line 15
-    sget-object p0, Ls6/i;->b:Ljava/util/UUID;
+    const/4 p0, 0x0
 
     .line 16
     .line 17
@@ -1064,7 +1064,7 @@
     .end annotation
 
     .line 1
-    sget-object v0, Ls6/i;->d:Ljava/util/UUID;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -1091,7 +1091,6 @@
     move-result-object p0
 
     .line 14
-    check-cast p0, Lw6/m$b;
 
     .line 15
     .line 16
@@ -1134,7 +1133,6 @@
     move-result-object p0
 
     .line 34
-    check-cast p0, Lw6/m$b;
 
     .line 35
     .line 36
@@ -1165,11 +1163,10 @@
     move-result-object v4
 
     .line 48
-    check-cast v4, Lw6/m$b;
 
     .line 49
     .line 50
-    iget-object v5, v4, Lw6/m$b;->e:[B
+    const/4 v5, 0x0
 
     .line 51
     .line 52
@@ -1185,11 +1182,11 @@
 
     .line 57
     .line 58
-    iget-object v6, v4, Lw6/m$b;->d:Ljava/lang/String;
+    const/4 v6, 0x0
 
     .line 59
     .line 60
-    iget-object v7, p0, Lw6/m$b;->d:Ljava/lang/String;
+    const/4 v7, 0x0
 
     .line 61
     .line 62
@@ -1205,11 +1202,11 @@
 
     .line 67
     .line 68
-    iget-object v4, v4, Lw6/m$b;->c:Ljava/lang/String;
+    const/4 v4, 0x0
 
     .line 69
     .line 70
-    iget-object v6, p0, Lw6/m$b;->c:Ljava/lang/String;
+    const/4 v6, 0x0
 
     .line 71
     .line 72
@@ -1282,11 +1279,10 @@
     move-result-object v4
 
     .line 103
-    check-cast v4, Lw6/m$b;
 
     .line 104
     .line 105
-    iget-object v4, v4, Lw6/m$b;->e:[B
+    const/4 v4, 0x0
 
     .line 106
     .line 107
@@ -1357,11 +1353,10 @@
     move-result-object v1
 
     .line 137
-    check-cast v1, Lw6/m$b;
 
     .line 138
     .line 139
-    iget-object v3, v1, Lw6/m$b;->e:[B
+    const/4 v3, 0x0
 
     .line 140
     .line 141
@@ -1434,7 +1429,6 @@
     move-result-object p0
 
     .line 172
-    check-cast p0, Lw6/m$b;
 
     .line 173
     .line 174
@@ -1510,7 +1504,7 @@
     move-result-object v0
 
     .line 7
-    new-instance v1, Lw6/B$d;
+    const/4 v1, 0x0
 
     .line 8
     .line 9
@@ -1720,7 +1714,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Ls6/i;->c:Ljava/util/UUID;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -1807,7 +1801,7 @@
 
     .line 10
     .line 11
-    iget-object v1, p2, Lw6/m$b;->e:[B
+    const/4 v1, 0x0
 
     .line 12
     .line 13
@@ -1835,7 +1829,7 @@
 
     .line 24
     .line 25
-    iget-object v2, p2, Lw6/m$b;->d:Ljava/lang/String;
+    const/4 v2, 0x0
 
     .line 26
     .line 27
@@ -1940,7 +1934,7 @@
 
     .line 71
     .line 72
-    iget-object v0, p2, Lw6/m$b;->c:Ljava/lang/String;
+    const/4 v0, 0x0
 
     .line 73
     .line 74
@@ -1956,7 +1950,7 @@
 
     .line 79
     .line 80
-    iget-object p4, p2, Lw6/m$b;->c:Ljava/lang/String;
+    const/4 p4, 0x0
 
     .line 81
     .line 82
@@ -1990,7 +1984,7 @@
     .line 94
     .line 95
     :goto_1
-    new-instance p2, Lw6/B$a;
+    const/4 p2, 0x0
 
     .line 96
     .line 97
@@ -2170,7 +2164,7 @@
 
     .line 6
     .line 7
-    sget-object v0, Ls6/i;->d:Ljava/util/UUID;
+    const/4 v0, 0x0
 
     .line 8
     .line 9
@@ -2229,7 +2223,7 @@
 
     .line 34
     :goto_0
-    new-instance v1, Lw6/C;
+    const/4 v1, 0x0
 
     .line 35
     .line 36

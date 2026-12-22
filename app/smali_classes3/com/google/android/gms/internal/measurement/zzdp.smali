@@ -286,7 +286,7 @@
     .line 104
     .line 105
     .line 106
-    move-result-object v14
+    const/4 v14, 0x0
 
     .line 107
     const-wide/32 v5, 0x17ae9

@@ -213,7 +213,7 @@
     .line 46
     .line 47
     .line 48
-    move-result v2
+    const/4 v2, 0x0
 
     .line 49
     if-eqz v2, :cond_2
@@ -232,7 +232,7 @@
     .line 56
     .line 57
     .line 58
-    move-result p1
+    const/4 p1, 0x0
 
     .line 59
     if-eqz p1, :cond_2
@@ -304,7 +304,7 @@
     .line 25
     .line 26
     .line 27
-    move-result v1
+    const/4 v1, 0x0
 
     .line 28
     add-int/2addr v0, v1
@@ -322,7 +322,7 @@
     .line 34
     .line 35
     .line 36
-    move-result v1
+    const/4 v1, 0x0
 
     .line 37
     add-int/2addr v0, v1

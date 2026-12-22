@@ -77,14 +77,14 @@
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 5
 
     .line 6
     .line 7
     .line 8
-    move-result p1
+    const/4 p1, 0x0
 
     .line 9
     const/4 v0, 0x3
@@ -176,7 +176,7 @@
     .line 11
     .line 12
     .line 13
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 14
 
@@ -219,7 +219,7 @@
     .line 7
     .line 8
     .line 9
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 10
     new-instance v1, LCe/p$b;

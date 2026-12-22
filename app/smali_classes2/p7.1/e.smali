@@ -104,7 +104,7 @@
     .line 35
     .line 36
     .line 37
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 38
     iput-object p2, p0, Lp7/e;->f:Lm7/E;

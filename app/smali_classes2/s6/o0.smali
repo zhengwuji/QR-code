@@ -127,7 +127,7 @@
 
     .line 11
     .line 12
-    new-instance v0, Ls6/n0;
+    const/4 v0, 0x0
 
     .line 13
     .line 14
@@ -1044,7 +1044,6 @@
     move-result-object v2
 
     .line 267
-    check-cast v2, Lw6/m;
 
     .line 268
     .line 269
@@ -1333,7 +1332,7 @@
 
     .line 411
     .line 412
-    sget-object v2, Lj7/c;->g:Ls6/h$a;
+    const/4 v2, 0x0
 
     .line 413
     .line 414
@@ -1345,7 +1344,6 @@
     move-result-object v1
 
     .line 418
-    check-cast v1, Lj7/c;
 
     .line 419
     .line 420

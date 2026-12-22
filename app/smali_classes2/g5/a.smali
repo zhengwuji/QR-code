@@ -190,7 +190,7 @@
     .line 8
     .line 9
     .line 10
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 11
 
@@ -453,7 +453,7 @@
     .line 7
     .line 8
     .line 9
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 10
     const-string v1, "getBillingClient"
@@ -476,7 +476,7 @@
     .line 20
     .line 21
     .line 22
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 23
     const-string v1, "getBillingClient != null return"
@@ -569,7 +569,7 @@
     .line 60
     .line 61
     .line 62
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 63
     const-string v0, "getBillingClient == null init"
@@ -1286,7 +1286,7 @@
     .line 105
     .line 106
     .line 107
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 108
 

@@ -1268,7 +1268,7 @@
     .line 208
     .line 209
     .line 210
-    move-result-object p4
+    const/4 p4, 0x0
 
     .line 211
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
@@ -1302,7 +1302,7 @@
     .line 225
     .line 226
     .line 227
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 228
 

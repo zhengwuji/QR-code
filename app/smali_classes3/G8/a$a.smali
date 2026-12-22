@@ -99,7 +99,7 @@
     .line 3
     .line 4
     .line 5
-    move-result v1
+    const/4 v1, 0x0
 
     .line 6
     if-nez v1, :cond_2
@@ -118,7 +118,7 @@
     .line 13
     .line 14
     .line 15
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 16
     invoke-interface {v1, v2}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z

@@ -1,0 +1,73 @@
+.class Lqrfix/BatchGenHelper$1;
+.super Ljava/lang/Object;
+.source "BatchGenHelper.java"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnShowListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lqrfix/BatchGenHelper;->showDialog(Landroid/app/Activity;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic val$act:Landroid/app/Activity;
+
+.field final synthetic val$dlg:Landroid/app/AlertDialog;
+
+.field final synthetic val$et:Landroid/widget/EditText;
+
+
+# direct methods
+.method constructor <init>(Landroid/app/AlertDialog;Landroid/widget/EditText;Landroid/app/Activity;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lqrfix/BatchGenHelper$1;->val$dlg:Landroid/app/AlertDialog;
+
+    iput-object p2, p0, Lqrfix/BatchGenHelper$1;->val$et:Landroid/widget/EditText;
+
+    iput-object p3, p0, Lqrfix/BatchGenHelper$1;->val$act:Landroid/app/Activity;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onShow(Landroid/content/DialogInterface;)V
+    .locals 1
+
+    iget-object p1, p0, Lqrfix/BatchGenHelper$1;->val$dlg:Landroid/app/AlertDialog;
+
+    const/4 v0, -0x1
+
+    invoke-virtual {p1, v0}, Landroid/app/AlertDialog;->getButton(I)Landroid/widget/Button;
+
+    move-result-object p1
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    :cond_0
+    new-instance v0, Lqrfix/BatchGenHelper$1$1;
+
+    invoke-direct {v0, p0}, Lqrfix/BatchGenHelper$1$1;-><init>(Lqrfix/BatchGenHelper$1;)V
+
+    invoke-virtual {p1, v0}, Landroid/widget/Button;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    return-void
+.end method

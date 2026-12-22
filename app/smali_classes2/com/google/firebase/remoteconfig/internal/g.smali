@@ -507,7 +507,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lcom/google/firebase/remoteconfig/internal/g$b;
+    const/4 v0, 0x0
 
     .line 2
     .line 3

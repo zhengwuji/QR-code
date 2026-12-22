@@ -80,7 +80,7 @@
 
     .line 7
     .line 8
-    new-instance v0, Lcom/google/firebase/installations/c$a;
+    const/4 v0, 0x0
 
     .line 9
     .line 10
@@ -478,7 +478,7 @@
     .line 4
     .line 5
     .line 6
-    new-instance v1, Lcom/google/firebase/installations/e;
+    const/4 v1, 0x0
 
     .line 7
     .line 8
@@ -528,7 +528,7 @@
     .line 4
     .line 5
     .line 6
-    new-instance v1, Lcom/google/firebase/installations/f;
+    const/4 v1, 0x0
 
     .line 7
     .line 8
@@ -913,7 +913,7 @@
     move-result-object v0
 
     .line 23
-    sget-object v1, Lcom/google/firebase/installations/c$b;->b:[I
+    const/4 v1, 0x0
 
     .line 24
     .line 25
@@ -1887,7 +1887,7 @@
     move-result-object v0
 
     .line 53
-    sget-object v1, Lcom/google/firebase/installations/c$b;->a:[I
+    const/4 v1, 0x0
 
     .line 54
     .line 55
@@ -2082,7 +2082,6 @@
     move-result-object v2
 
     .line 20
-    check-cast v2, Lcom/google/firebase/installations/h;
 
     .line 21
     .line 22
@@ -2175,7 +2174,6 @@
     move-result-object v2
 
     .line 20
-    check-cast v2, Lcom/google/firebase/installations/h;
 
     .line 21
     .line 22

@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lcom/google/android/gms/internal/ads/zzbrp;
+    const/4 v0, 0x0
 
     .line 5
     .line 6
@@ -61,7 +61,7 @@
     .line 4
     .line 5
     .line 6
-    move-result p1
+    const/4 p1, 0x0
 
     .line 7
     return p1

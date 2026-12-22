@@ -76,7 +76,7 @@
 
     .line 12
     .line 13
-    new-instance p1, LU4/c;
+    const/4 p1, 0x0
 
     .line 14
     .line 15
@@ -95,7 +95,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, LT4/a;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -111,7 +111,7 @@
     .line 9
     .line 10
     .line 11
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 12
     invoke-virtual {p0, p1, v0}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
@@ -162,7 +162,7 @@
     .line 18
     .line 19
     .line 20
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 21
     invoke-virtual {v0, v1}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
@@ -221,7 +221,7 @@
     .line 17
     .line 18
     .line 19
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 20
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z

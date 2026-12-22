@@ -346,7 +346,7 @@
 
     .line 48
     .line 49
-    iget v6, v5, LV6/b;->e:F
+    const/4 v6, 0x0
 
     .line 50
     .line 51
@@ -434,7 +434,7 @@
     .line 91
     .line 92
     .line 93
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 94
     rsub-int/lit8 p2, v2, -0x1
@@ -451,14 +451,14 @@
     .line 99
     .line 100
     .line 101
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 102
 
     .line 103
     .line 104
     .line 105
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 106
     invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z

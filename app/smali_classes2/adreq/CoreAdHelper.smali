@@ -55,7 +55,7 @@
     .line 17
     .line 18
     .line 19
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 20
     invoke-virtual {v3, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -86,7 +86,7 @@
     .line 33
     .line 34
     .line 35
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 36
     invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -121,7 +121,7 @@
     .line 50
     .line 51
     .line 52
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 53
     invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -140,7 +140,7 @@
     .line 60
     .line 61
     .line 62
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 63
     invoke-virtual {p1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -163,7 +163,7 @@
     .line 72
     .line 73
     .line 74
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 75
     invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z

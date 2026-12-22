@@ -51,7 +51,7 @@
     .locals 4
 
     .line 1
-    sget-object v0, Lcom/google/android/gms/internal/ads/zzbjg;->zzlB:Lcom/google/android/gms/internal/ads/zzbix;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -107,7 +107,7 @@
     move-result v0
 
     .line 28
-    sget-object v2, Lcom/google/android/gms/internal/ads/zzbjg;->zzlD:Lcom/google/android/gms/internal/ads/zzbix;
+    const/4 v2, 0x0
 
     .line 29
     .line 30
@@ -274,7 +274,7 @@
     move-result-object v1
 
     .line 12
-    new-instance v2, Lcom/google/android/gms/internal/ads/zzbvq;
+    const/4 v2, 0x0
 
     .line 13
     .line 14
@@ -379,7 +379,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/google/android/gms/internal/ads/zzbjg;->zzlB:Lcom/google/android/gms/internal/ads/zzbix;
+    const/4 v0, 0x0
 
     .line 2
     .line 3

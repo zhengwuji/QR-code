@@ -116,7 +116,7 @@
     .line 50
     .line 51
     .line 52
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 53
 
@@ -163,7 +163,7 @@
     .line 15
     .line 16
     .line 17
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 18
 
@@ -311,7 +311,7 @@
     .line 49
     .line 50
     .line 51
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 52
 
@@ -358,7 +358,7 @@
     .line 15
     .line 16
     .line 17
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 18
 
@@ -488,7 +488,7 @@
     .line 38
     .line 39
     .line 40
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 41
 

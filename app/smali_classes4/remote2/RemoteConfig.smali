@@ -286,7 +286,7 @@
     .line 6
     .line 7
     .line 8
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 9
     iput-object v0, p0, Lremote2/RemoteConfig;->a:Lcom/google/firebase/remoteconfig/a;
@@ -325,7 +325,7 @@
     .line 23
     .line 24
     .line 25
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 26
     if-eqz p1, :cond_2
@@ -535,7 +535,7 @@
     .line 71
     .line 72
     .line 73
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 74
     iput-object v3, p0, Lremote2/RemoteConfig;->a:Lcom/google/firebase/remoteconfig/a;
@@ -554,7 +554,7 @@
     .line 82
     .line 83
     .line 84
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 85
     invoke-virtual {v2, v0}, Ld8/l;->f(Ld8/h;)Ld8/l;

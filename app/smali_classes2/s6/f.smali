@@ -49,7 +49,7 @@
 
     .line 5
     .line 6
-    new-instance p1, Ls6/p0;
+    const/4 p1, 0x0
 
     .line 7
     .line 8
@@ -427,7 +427,6 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Ls6/a1;
 
     .line 8
     .line 9
@@ -481,7 +480,6 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lt6/t0;
 
     .line 8
     .line 9
@@ -547,7 +545,6 @@
     move-result-object v0
 
     .line 16
-    check-cast v0, LT6/U;
 
     .line 17
     .line 18
@@ -615,7 +612,6 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LT6/U;
 
     .line 8
     .line 9
@@ -715,7 +711,7 @@
 
     .line 51
     .line 52
-    iget-object p2, p1, Ls6/p0;->b:Ls6/o0;
+    const/4 p2, 0x0
 
     .line 53
     .line 54
@@ -785,7 +781,6 @@
     move-result-object p2
 
     .line 88
-    iput-object p2, p1, Ls6/p0;->b:Ls6/o0;
 
     .line 89
     .line 90
@@ -809,7 +804,6 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LT6/U;
 
     .line 8
     .line 9
@@ -1001,7 +995,6 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LT6/U;
 
     .line 8
     .line 9

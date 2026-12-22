@@ -34,22 +34,10 @@ unknownFiles:
   okhttp3/internal/publicsuffix/NOTICE: 8
   okhttp3/internal/publicsuffix/publicsuffixes.gz: 0
 doNotCompress:
-- classes.dex
-- classes2.dex
-- classes3.dex
-- classes4.dex
 - resources.arsc
-- lib/arm64-v8a/libapminsighta.so
-- lib/arm64-v8a/libapminsightb.so
 - lib/arm64-v8a/libbarhopper_v3.so
-- lib/arm64-v8a/libbuffer_pgl.so
-- lib/arm64-v8a/libfile_lock_pgl.so
 - lib/arm64-v8a/libimage_processing_util_jni.so
-- lib/arm64-v8a/libnms.so
-- lib/arm64-v8a/libpglarmor.so
-- lib/arm64-v8a/libsecore.so
 - lib/arm64-v8a/libsurface_util_jni.so
-- lib/arm64-v8a/libtt_ugen_layout.so
 - META-INF/services/hd.N
 - META-INF/services/md.s
 - png

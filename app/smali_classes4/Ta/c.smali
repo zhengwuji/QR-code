@@ -38,7 +38,7 @@
 
     .line 6
     .line 7
-    new-instance v0, Lcom/my/target/y2;
+    const/4 v0, 0x0
 
     .line 8
     .line 9
@@ -51,7 +51,7 @@
 
     .line 13
     .line 14
-    new-instance v0, Lcom/my/target/Ha;
+    const/4 v0, 0x0
 
     .line 15
     .line 16
@@ -85,7 +85,7 @@
 
     .line 31
     .line 32
-    new-instance v0, LTa/a;
+    const/4 v0, 0x0
 
     .line 33
     .line 34

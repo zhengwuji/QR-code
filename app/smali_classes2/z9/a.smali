@@ -34,7 +34,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lz9/a;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -57,7 +57,7 @@
     .line 4
     .line 5
     .line 6
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 7
     if-eqz v0, :cond_0
@@ -76,7 +76,7 @@
     .line 13
     .line 14
     .line 15
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 16
     if-eqz p1, :cond_1
@@ -102,7 +102,7 @@
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    const/4 p0, 0x0
 
     .line 5
     const/4 v0, 0x0
@@ -121,7 +121,7 @@
     .line 10
     .line 11
     .line 12
-    move-result-object p0
+    const/4 p0, 0x0
 
     .line 13
     invoke-virtual {p0, p1}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
@@ -151,14 +151,14 @@
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 5
 
     .line 6
     .line 7
     .line 8
-    move-result-wide v1
+    const-wide/16 v1, 0x0
 
     .line 9
     new-instance p1, Ljava/util/HashSet;

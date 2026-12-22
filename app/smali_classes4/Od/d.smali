@@ -539,7 +539,6 @@
 
     .line 36
     .line 37
-    check-cast v0, Lorg/conscrypt/ConscryptHostnameVerifier;
 
     .line 38
     .line 39

@@ -1041,7 +1041,7 @@
     .line 18
     .line 19
     .line 20
-    move-result-object p1
+    const/4 p1, 0x0
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

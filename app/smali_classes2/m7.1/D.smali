@@ -99,7 +99,7 @@
     .line 18
     :cond_1
     :try_start_1
-    new-instance v2, Lcom/google/android/gms/ads/internal/client/Y1;
+    const/4 v2, 0x0
 
     .line 19
     .line 20

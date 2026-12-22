@@ -302,7 +302,7 @@
 
     .line 55
     .line 56
-    new-instance p3, Ly9/h;
+    const/4 p3, 0x0
 
     .line 57
     .line 58
@@ -366,7 +366,7 @@
     .locals 1
 
     .line 1
-    const-class v0, Lcom/google/firebase/remoteconfig/c;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -378,7 +378,6 @@
     move-result-object p0
 
     .line 7
-    check-cast p0, Lcom/google/firebase/remoteconfig/c;
 
     .line 8
     .line 9
@@ -731,7 +730,7 @@
 
     .line 22
     .line 23
-    new-instance v4, Ly9/f;
+    const/4 v4, 0x0
 
     .line 24
     .line 25
@@ -783,7 +782,7 @@
     move-result-object v1
 
     .line 11
-    new-instance v2, Ly9/g;
+    const/4 v2, 0x0
 
     .line 12
     .line 13
@@ -827,7 +826,7 @@
 
     .line 6
     .line 7
-    new-instance v2, Ly9/e;
+    const/4 v2, 0x0
 
     .line 8
     .line 9
@@ -914,7 +913,7 @@
 
     .line 2
     .line 3
-    new-instance v1, Ly9/d;
+    const/4 v1, 0x0
 
     .line 4
     .line 5

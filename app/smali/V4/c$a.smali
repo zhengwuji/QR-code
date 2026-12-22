@@ -65,7 +65,7 @@
     .line 4
     :try_start_0
 
-    move-result v0
+    const/4 v0, 0x0
 
     if-nez v0, :cond_0
 
@@ -73,13 +73,13 @@
     iget-object v0, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v3
+    const/4 v3, 0x0
 
 
-    move-result v4
+    const/4 v4, 0x0
 
 
-    move-result-object v7
+    const/4 v7, 0x0
 
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -110,20 +110,20 @@
     iget-object v0, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v0
+    const/4 v0, 0x0
 
 
     iget-object v0, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v0
+    const/4 v0, 0x0
 
 
     .line 11
     iget-object v0, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v0
+    const/4 v0, 0x0
 
 
     return-void
@@ -141,14 +141,14 @@
     :cond_0
     :try_start_1
 
-    move-result-object v7
+    const/4 v7, 0x0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 13
     :try_start_2
 
-    move-result-object v7
+    const/4 v7, 0x0
 
     if-eqz v0, :cond_1
 
@@ -158,13 +158,13 @@
     iget-wide v10, v1, LV4/c$a;->a:J
 
 
-    move-result-wide v12
+    const-wide/16 v12, 0x0
 
     add-long/2addr v10, v12
 
     .line 15
 
-    move-result-object v0
+    const/4 v0, 0x0
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
@@ -199,13 +199,13 @@
     iget-object v0, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v3
+    const/4 v3, 0x0
 
 
-    move-result v4
+    const/4 v4, 0x0
 
 
-    move-result-object v8
+    const/4 v8, 0x0
 
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_2
@@ -296,10 +296,10 @@
     iget-object v0, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v3
+    const/4 v3, 0x0
 
 
-    move-result v4
+    const/4 v4, 0x0
 
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_3
@@ -354,10 +354,10 @@
     iget-object v9, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v9
+    const/4 v9, 0x0
 
 
-    move-result-object v9
+    const/4 v9, 0x0
 
     invoke-static {v13, v6, v8, v15, v9}, LS4/b;->c(Ljava/io/RandomAccessFile;[BIILjava/lang/String;)V
 
@@ -374,10 +374,10 @@
     iget-object v0, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v0
+    const/4 v0, 0x0
 
 
-    move-result v0
+    const/4 v0, 0x0
 
     if-eqz v0, :cond_7
 
@@ -405,10 +405,10 @@
     iget-object v0, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v3
+    const/4 v3, 0x0
 
 
-    move-result v4
+    const/4 v4, 0x0
 
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_3
@@ -423,7 +423,7 @@
     iget-object v0, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v3
+    const/4 v3, 0x0
 
     const-string v4, "Network link failed."
 
@@ -447,12 +447,12 @@
     iget-object v3, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v4
+    const/4 v4, 0x0
 
     if-eqz v2, :cond_9
 
 
-    move-result v5
+    const/4 v5, 0x0
 
     goto :goto_8
 
@@ -507,20 +507,20 @@
     iget-object v2, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v2
+    const/4 v2, 0x0
 
 
     iget-object v2, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v2
+    const/4 v2, 0x0
 
 
     .line 42
     iget-object v2, v1, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v2
+    const/4 v2, 0x0
 
 
     throw v0
@@ -533,7 +533,7 @@
     iget-object p1, p0, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object v0
+    const/4 v0, 0x0
 
     const/16 v1, 0x259
 
@@ -546,7 +546,7 @@
     iget-object p1, p0, LV4/c$a;->b:LV4/c;
 
 
-    move-result-object p1
+    const/4 p1, 0x0
 
 
     return-void

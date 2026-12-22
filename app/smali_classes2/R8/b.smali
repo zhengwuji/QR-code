@@ -400,7 +400,7 @@
     .line 5
     .line 6
     .line 7
-    move-result v0
+    const/4 v0, 0x0
 
     .line 8
     const/4 v1, 0x0
@@ -450,7 +450,7 @@
 
     .line 28
     .line 29
-    new-instance v2, Lcom/google/firebase/analytics/connector/internal/b;
+    const/4 v2, 0x0
 
     .line 30
     .line 31
@@ -478,7 +478,7 @@
 
     .line 42
     .line 43
-    new-instance v2, Lcom/google/firebase/analytics/connector/internal/d;
+    const/4 v2, 0x0
 
     .line 44
     .line 45
@@ -545,7 +545,7 @@
     .line 9
     .line 10
     .line 11
-    move-result v0
+    const/4 v0, 0x0
 
     .line 12
     if-nez v0, :cond_1
@@ -560,7 +560,7 @@
     .line 16
     .line 17
     .line 18
-    move-result v0
+    const/4 v0, 0x0
 
     .line 19
     if-nez v0, :cond_2
@@ -575,7 +575,7 @@
     .line 23
     .line 24
     .line 25
-    move-result v0
+    const/4 v0, 0x0
 
     .line 26
     if-nez v0, :cond_3
@@ -646,7 +646,7 @@
     .line 4
     .line 5
     .line 6
-    move-result v0
+    const/4 v0, 0x0
 
     .line 7
     if-nez v0, :cond_0
@@ -761,7 +761,7 @@
     .line 29
     .line 30
     .line 31
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 32
     invoke-interface {v0, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
@@ -784,7 +784,7 @@
     .line 2
     .line 3
     .line 4
-    move-result v0
+    const/4 v0, 0x0
 
     .line 5
     if-nez v0, :cond_0
@@ -803,7 +803,7 @@
     .line 11
     .line 12
     .line 13
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 14
     invoke-virtual {v0, p1}, LY7/a;->g(Landroid/os/Bundle;)V

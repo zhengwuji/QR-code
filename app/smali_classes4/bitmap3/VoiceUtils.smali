@@ -456,7 +456,7 @@
     .line 42
     .line 43
     .line 44
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 45
     new-instance v5, Ljava/lang/StringBuilder;
@@ -608,7 +608,7 @@
     .line 116
     .line 117
     .line 118
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 119
     new-instance v1, Ljava/lang/StringBuilder;
@@ -749,7 +749,7 @@
     .line 37
     .line 38
     .line 39
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 40
     new-instance v1, Ljava/lang/StringBuilder;

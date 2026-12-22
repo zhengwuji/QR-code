@@ -42,7 +42,7 @@
     .line 11
     .line 12
     .line 13
-    sget-object v1, LC9/c;->a:Lconfigurator/Configurator;
+    const/4 v1, 0x0
 
     .line 14
     .line 15
@@ -109,7 +109,7 @@
 
     .line 2
     .line 3
-    sget-object p1, LC9/d;->c:LC9/d;
+    const/4 p1, 0x0
 
     .line 4
     .line 5
@@ -129,7 +129,7 @@
 
     .line 11
     .line 12
-    sget-object p1, LC9/d;->d:LC9/d;
+    const/4 p1, 0x0
 
     .line 13
     .line 14
@@ -137,7 +137,7 @@
 
     .line 15
     :cond_1
-    sget-object p1, LC9/d;->e:LC9/d;
+    const/4 p1, 0x0
 
     .line 16
     .line 17
@@ -276,15 +276,15 @@
     .line 43
     .line 44
     .line 45
-    new-instance v2, LC9/z;
+    const/4 v2, 0x0
 
     .line 46
     .line 47
-    sget-object v13, LC9/i;->c:LC9/i;
+    const/4 v13, 0x0
 
     .line 48
     .line 49
-    new-instance v4, LC9/C;
+    const/4 v4, 0x0
 
     .line 50
     .line 51
@@ -320,7 +320,7 @@
     move-result-wide v8
 
     .line 67
-    new-instance v10, LC9/e;
+    const/4 v10, 0x0
 
     .line 68
     .line 69
@@ -588,7 +588,7 @@
     move-object v13, v11
 
     .line 82
-    sget-object v11, LC9/t;->e:LC9/t;
+    const/4 v11, 0x0
 
     .line 83
     .line 84

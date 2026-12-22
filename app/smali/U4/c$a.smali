@@ -54,7 +54,7 @@
     iget-object v0, v1, LU4/c$a;->a:LU4/c;
 
 
-    move-result v3
+    const/4 v3, 0x0
 
     invoke-static {v0, v3}, LU4/c;->l(LU4/c;Z)Z
 
@@ -69,7 +69,7 @@
 
     .line 4
 
-    move-result-object v3
+    const/4 v3, 0x0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
@@ -89,7 +89,7 @@
     iget-object v0, v1, LU4/c$a;->a:LU4/c;
 
 
-    move-result-wide v4
+    const-wide/16 v4, 0x0
 
     iget-object v6, v1, LU4/c$a;->a:LU4/c;
 
@@ -103,7 +103,7 @@
 
     .line 7
 
-    move-result-object v2
+    const/4 v2, 0x0
 
     goto :goto_0
 
@@ -209,7 +209,7 @@
     iget-object v7, v1, LU4/c$a;->a:LU4/c;
 
 
-    move-result-object v7
+    const/4 v7, 0x0
 
 
     const-wide/16 v7, 0x0
@@ -328,10 +328,10 @@
     iget-object v7, v1, LU4/c$a;->a:LU4/c;
 
 
-    move-result-object v7
+    const/4 v7, 0x0
 
 
-    move-result-object v7
+    const/4 v7, 0x0
 
     invoke-static {v14, v4, v15, v10, v7}, LS4/b;->c(Ljava/io/RandomAccessFile;[BIILjava/lang/String;)V
 
@@ -452,10 +452,10 @@
     iget-object v0, v1, LU4/c$a;->a:LU4/c;
 
 
-    move-result v3
+    const/4 v3, 0x0
 
 
-    move-result-object v4
+    const/4 v4, 0x0
 
     invoke-static {v0, v3, v4}, LU4/c;->j(LU4/c;ILjava/lang/String;)V
     :try_end_6

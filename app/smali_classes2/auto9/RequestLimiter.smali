@@ -78,7 +78,7 @@
     .line 5
     .line 6
     .line 7
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 8
     iput-object v0, p0, Lauto9/RequestLimiter;->a:Lcom/google/firebase/installations/i;
@@ -156,7 +156,7 @@
     .line 26
     .line 27
     .line 28
-    move-result-wide v2
+    const-wide/16 v2, 0x0
 
     .line 29
     long-to-double v2, v2
@@ -364,7 +364,7 @@
     .line 9
     .line 10
     .line 11
-    move-result-wide v0
+    const-wide/16 v0, 0x0
 
     .line 12
     iget-wide v2, p0, Lauto9/RequestLimiter;->b:J
@@ -490,7 +490,7 @@
     .line 28
     .line 29
     .line 30
-    move-result-wide v2
+    const-wide/16 v2, 0x0
 
     .line 31
     add-long/2addr v2, v0

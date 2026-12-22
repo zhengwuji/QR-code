@@ -41,7 +41,7 @@
     .line 4
     .line 5
     .line 6
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 7
     return-object v0

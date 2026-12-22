@@ -235,7 +235,7 @@
 
     .line 8
     .line 9
-    new-instance v1, Lw6/u$a$a;
+    const/4 v1, 0x0
 
     .line 10
     .line 11
@@ -289,15 +289,14 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, Lw6/u$a$a;
 
     .line 18
     .line 19
-    iget-object v2, v1, Lw6/u$a$a;->b:Lw6/u;
+    const/4 v2, 0x0
 
     .line 20
     .line 21
-    iget-object v1, v1, Lw6/u$a$a;->a:Landroid/os/Handler;
+    const/4 v1, 0x0
 
     .line 22
     .line 23
@@ -359,15 +358,14 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, Lw6/u$a$a;
 
     .line 18
     .line 19
-    iget-object v2, v1, Lw6/u$a$a;->b:Lw6/u;
+    const/4 v2, 0x0
 
     .line 20
     .line 21
-    iget-object v1, v1, Lw6/u$a$a;->a:Landroid/os/Handler;
+    const/4 v1, 0x0
 
     .line 22
     .line 23
@@ -429,15 +427,14 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, Lw6/u$a$a;
 
     .line 18
     .line 19
-    iget-object v2, v1, Lw6/u$a$a;->b:Lw6/u;
+    const/4 v2, 0x0
 
     .line 20
     .line 21
-    iget-object v1, v1, Lw6/u$a$a;->a:Landroid/os/Handler;
+    const/4 v1, 0x0
 
     .line 22
     .line 23
@@ -499,15 +496,14 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, Lw6/u$a$a;
 
     .line 18
     .line 19
-    iget-object v2, v1, Lw6/u$a$a;->b:Lw6/u;
+    const/4 v2, 0x0
 
     .line 20
     .line 21
-    iget-object v1, v1, Lw6/u$a$a;->a:Landroid/os/Handler;
+    const/4 v1, 0x0
 
     .line 22
     .line 23
@@ -569,15 +565,14 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, Lw6/u$a$a;
 
     .line 18
     .line 19
-    iget-object v2, v1, Lw6/u$a$a;->b:Lw6/u;
+    const/4 v2, 0x0
 
     .line 20
     .line 21
-    iget-object v1, v1, Lw6/u$a$a;->a:Landroid/os/Handler;
+    const/4 v1, 0x0
 
     .line 22
     .line 23
@@ -639,15 +634,14 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, Lw6/u$a$a;
 
     .line 18
     .line 19
-    iget-object v2, v1, Lw6/u$a$a;->b:Lw6/u;
+    const/4 v2, 0x0
 
     .line 20
     .line 21
-    iget-object v1, v1, Lw6/u$a$a;->a:Landroid/os/Handler;
+    const/4 v1, 0x0
 
     .line 22
     .line 23
@@ -710,11 +704,10 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, Lw6/u$a$a;
 
     .line 18
     .line 19
-    iget-object v2, v1, Lw6/u$a$a;->b:Lw6/u;
+    const/4 v2, 0x0
 
     .line 20
     .line 21

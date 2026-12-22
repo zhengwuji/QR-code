@@ -31,7 +31,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, LB7/b;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -60,7 +60,7 @@
     .line 6
     .line 7
     .line 8
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 9
     new-instance v1, LB7/a;

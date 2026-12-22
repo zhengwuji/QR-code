@@ -91,7 +91,7 @@
     .line 13
     .line 14
     .line 15
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 16
 
@@ -130,7 +130,7 @@
     .line 13
     .line 14
     .line 15
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 16
 

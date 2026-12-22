@@ -545,7 +545,7 @@
     move-exception p1
 
     .line 22
-    new-instance v0, Lcom/google/firebase/installations/d;
+    const/4 v0, 0x0
 
     .line 23
     .line 24
@@ -946,7 +946,7 @@
 
     .line 119
     :catch_2
-    new-instance p1, Lcom/google/firebase/installations/d;
+    const/4 p1, 0x0
 
     .line 120
     .line 121
@@ -2214,7 +2214,7 @@
 
     .line 126
     :cond_3
-    new-instance v3, Lcom/google/firebase/installations/d;
+    const/4 v3, 0x0
 
     .line 127
     .line 128
@@ -2260,7 +2260,7 @@
 
     .line 146
     :cond_4
-    new-instance p1, Lcom/google/firebase/installations/d;
+    const/4 p1, 0x0
 
     .line 147
     .line 148
@@ -2276,7 +2276,7 @@
 
     .line 154
     :cond_5
-    new-instance p1, Lcom/google/firebase/installations/d;
+    const/4 p1, 0x0
 
     .line 155
     .line 156
@@ -2605,7 +2605,7 @@
 
     .line 150
     :cond_3
-    new-instance v2, Lcom/google/firebase/installations/d;
+    const/4 v2, 0x0
 
     .line 151
     .line 152
@@ -2685,7 +2685,7 @@
     .line 185
     .line 186
     :cond_5
-    new-instance p1, Lcom/google/firebase/installations/d;
+    const/4 p1, 0x0
 
     .line 187
     .line 188
@@ -2701,7 +2701,7 @@
 
     .line 194
     :cond_6
-    new-instance p1, Lcom/google/firebase/installations/d;
+    const/4 p1, 0x0
 
     .line 195
     .line 196

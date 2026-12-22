@@ -261,7 +261,7 @@
 
     .line 111
     .line 112
-    iget-object v4, v2, Li7/n$a;->a:Ljava/lang/String;
+    const/4 v4, 0x0
 
     .line 113
     .line 114
@@ -357,7 +357,7 @@
 
     .line 159
     .line 160
-    iget-object v3, v1, Li7/n$b;->a:Ljava/lang/String;
+    const/4 v3, 0x0
 
     .line 161
     .line 162

@@ -93,31 +93,10 @@
 .end method
 
 .method public static C()Z
-    .locals 2
+    .locals 1
 
-    .line 1
-    sget v0, Lqrcod/QRCodeHelper;->n:I
-
-    .line 2
-    .line 3
-    const/16 v1, 0x65
-
-    .line 4
-    .line 5
-    if-ne v0, v1, :cond_0
-
-    .line 6
-    .line 7
     const/4 v0, 0x1
 
-    .line 8
-    return v0
-
-    .line 9
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 10
     return v0
 .end method
 
@@ -1887,30 +1866,10 @@
 .end method
 
 .method public static v()Z
-    .locals 2
+    .locals 1
 
-    .line 1
-    const/4 v0, -0x1
-
-    .line 2
-    sget v1, Lqrcod/QRCodeHelper;->i:I
-
-    .line 3
-    .line 4
-    if-ne v0, v1, :cond_0
-
-    .line 5
-    .line 6
     const/4 v0, 0x1
 
-    .line 7
-    return v0
-
-    .line 8
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 9
     return v0
 .end method
 

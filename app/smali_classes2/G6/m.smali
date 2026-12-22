@@ -20,7 +20,7 @@
     move-result-object v0
 
     .line 5
-    sget-object v1, Lg6/a;->a:Lconfigurator/Configurator;
+    const/4 v1, 0x0
 
     .line 6
     .line 7

@@ -68,7 +68,7 @@
     .line 11
     .line 12
     .line 13
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 14
     invoke-virtual {v1, v2}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -87,7 +87,7 @@
 
     .line 21
     .line 22
-    new-instance v2, LV4/c;
+    const/4 v2, 0x0
 
     .line 23
     .line 24
@@ -99,7 +99,7 @@
     .line 28
     .line 29
     .line 30
-    move-result-object p0
+    const/4 p0, 0x0
 
     .line 31
     invoke-virtual {v1, p0, v2}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
@@ -178,7 +178,7 @@
     .line 7
     .line 8
     .line 9
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 10
     invoke-virtual {v1, v2}, Ljava/util/concurrent/ConcurrentHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;

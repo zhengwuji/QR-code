@@ -949,6 +949,17 @@
     :cond_2
     :goto_3
     invoke-virtual {p0}, Lfe/c;->u()Landroid/content/Context;
+    move-result-object v1
+    invoke-static {v1, p1}, Lqrfix/EnhancedDecoder;->decodeFallbackPayload(Landroid/content/Context;Landroid/net/Uri;)Ljava/lang/Object;
+    move-result-object v1
+    if-eqz v1, :cond_qrfix_alb_fail
+    check-cast v1, Lscan4/ScanResultPayload;
+    new-instance p1, Lve/t;
+    invoke-direct {p1, p0, v1}, Lve/t;-><init>(Lqrcodereader/barcodescanner/scan/qrscanner/page/scan/ScanAlbumActivity;Lscan4/ScanResultPayload;)V
+    invoke-direct {p0, p1}, Lqrcodereader/barcodescanner/scan/qrscanner/page/scan/ScanAlbumActivity;->j0(Ljava/lang/Runnable;)V
+    goto :goto_5
+    :cond_qrfix_alb_fail
+    invoke-virtual {p0}, Lfe/c;->u()Landroid/content/Context;
 
     .line 116
     .line 117

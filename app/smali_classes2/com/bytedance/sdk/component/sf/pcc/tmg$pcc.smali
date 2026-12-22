@@ -358,7 +358,7 @@
     .locals 1
 
     .line 6
-    new-instance v0, Lcom/bytedance/sdk/component/sf/pcc/tmg$pcc$1;
+    const/4 v0, 0x0
 
     invoke-direct {v0, p0}, Lcom/bytedance/sdk/component/sf/pcc/tmg$pcc$1;-><init>(Lcom/bytedance/sdk/component/sf/pcc/tmg$pcc;)V
 

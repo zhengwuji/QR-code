@@ -147,7 +147,7 @@
     .end annotation
 
     .line 1
-    const-class v0, Lcom/google/firebase/crashlytics/a;
+    const/4 v0, 0x0
 
     .line 2
     .line 3

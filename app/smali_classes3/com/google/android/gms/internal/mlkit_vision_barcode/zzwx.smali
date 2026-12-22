@@ -40,21 +40,21 @@
     .line 12
     .line 13
     .line 14
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 15
 
     .line 16
     .line 17
     .line 18
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 19
 
     .line 20
     .line 21
     .line 22
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 23
     const-string v0, "json"

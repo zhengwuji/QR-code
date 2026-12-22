@@ -4059,7 +4059,7 @@
     .line 254
     .line 255
     .line 256
-    move-result v0
+    const/4 v0, 0x0
 
     .line 257
     if-eqz v0, :cond_5
@@ -4227,6 +4227,8 @@
 
     .line 17
     invoke-static {p1, v0}, Lne/i;->g(Landroid/view/View;Z)V
+
+    invoke-static {p0}, Lqrfix/SettingsToolboxHelper;->attachToCreateResult(Landroid/app/Activity;)V
 
     .line 18
     .line 19

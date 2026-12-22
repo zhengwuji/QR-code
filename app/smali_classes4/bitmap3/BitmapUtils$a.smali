@@ -356,7 +356,7 @@
     .line 143
     .line 144
     .line 145
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 146
     iget-object v4, p0, Lbitmap3/BitmapUtils$a;->c:Landroid/app/Activity;

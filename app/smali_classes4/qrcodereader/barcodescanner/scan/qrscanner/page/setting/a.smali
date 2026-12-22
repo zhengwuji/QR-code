@@ -1276,6 +1276,8 @@
     :cond_0
     invoke-direct {p0, p1}, Lqrcodereader/barcodescanner/scan/qrscanner/page/setting/a;->u2(Landroid/view/View;)V
 
+    invoke-static {p1}, Lqrfix/SettingsToolboxHelper;->attachToSettings(Landroid/view/View;)V
+
     .line 35
     .line 36
     .line 37

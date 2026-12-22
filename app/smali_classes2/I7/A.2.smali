@@ -118,7 +118,7 @@
     .line 40
     .line 41
     .line 42
-    new-instance v1, Li7/A$d;
+    const/4 v1, 0x0
 
     .line 43
     .line 44

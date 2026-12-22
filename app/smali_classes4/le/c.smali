@@ -301,7 +301,7 @@
     .line 62
     .line 63
     .line 64
-    new-instance p1, Lm7/A$a;
+    const/4 p1, 0x0
 
     .line 65
     .line 66
@@ -313,14 +313,14 @@
     .line 70
     .line 71
     .line 72
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 73
 
     .line 74
     .line 75
     .line 76
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 77
     const-string v0, "build(...)"

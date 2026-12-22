@@ -503,7 +503,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lcom/google/firebase/concurrent/b;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -522,7 +522,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lcom/google/firebase/concurrent/b;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -578,7 +578,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lcom/google/firebase/concurrent/o;
+    const/4 v0, 0x0
 
     .line 2
     .line 3

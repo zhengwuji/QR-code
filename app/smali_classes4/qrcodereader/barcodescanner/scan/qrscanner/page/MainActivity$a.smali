@@ -312,7 +312,7 @@
     .line 127
     .line 128
     .line 129
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 130
     iget-object v0, p0, Lqrcodereader/barcodescanner/scan/qrscanner/page/MainActivity$a;->a:Lqrcodereader/barcodescanner/scan/qrscanner/page/MainActivity;

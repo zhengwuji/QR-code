@@ -96,7 +96,7 @@
     .line 7
     .line 8
     .line 9
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 10
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;

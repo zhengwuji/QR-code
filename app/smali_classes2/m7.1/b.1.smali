@@ -111,7 +111,7 @@
 
     .line 13
     .line 14
-    new-instance v1, Lcom/google/android/gms/ads/internal/client/d1;
+    const/4 v1, 0x0
 
     .line 15
     .line 16
@@ -142,7 +142,7 @@
 
     .line 27
     .line 28
-    new-instance v2, Lcom/google/android/gms/ads/internal/client/d1;
+    const/4 v2, 0x0
 
     .line 29
     .line 30

@@ -181,7 +181,6 @@
     move-result-object v0
 
     .line 15
-    check-cast v0, Li7/s$c;
 
     .line 16
     .line 17
@@ -249,7 +248,6 @@
     move-result-object v0
 
     .line 17
-    check-cast v0, Li7/s$c;
 
     .line 18
     .line 19
@@ -320,7 +318,7 @@
 
     .line 10
     .line 11
-    new-instance v1, Li7/s$c;
+    const/4 v1, 0x0
 
     .line 12
     .line 13
@@ -637,7 +635,6 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, Li7/s$c;
 
     .line 18
     .line 19
@@ -716,11 +713,10 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, Li7/s$c;
 
     .line 18
     .line 19
-    iget-object v2, v1, Li7/s$c;->a:Ljava/lang/Object;
+    const/4 v2, 0x0
 
     .line 20
     .line 21

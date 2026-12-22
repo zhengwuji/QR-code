@@ -26,15 +26,15 @@
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iget-boolean v0, p1, Lcom/google/android/gms/ads/internal/client/Z1;->a:Z
+    const/4 v0, 0x0
 
     iput-boolean v0, p0, Lm7/E;->a:Z
 
-    iget-boolean v0, p1, Lcom/google/android/gms/ads/internal/client/Z1;->b:Z
+    const/4 v0, 0x0
 
     iput-boolean v0, p0, Lm7/E;->b:Z
 
-    iget-boolean p1, p1, Lcom/google/android/gms/ads/internal/client/Z1;->c:Z
+    const/4 p1, 0x0
 
     iput-boolean p1, p0, Lm7/E;->c:Z
 

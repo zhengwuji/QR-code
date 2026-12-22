@@ -36,4 +36,14 @@
             <extra android:name="qr_tab" android:value="2" />
         </intent>
     </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_clipboard"
+        android:enabled="true"
+        android:icon="@drawable/vector_ic_tab_create_selected"
+        android:shortcutShortLabel="@string/clipboard">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="qrcodereader.barcodescanner.scan.qrscanner"
+            android:targetClass="qrfix.ClipboardQrActivity" />
+    </shortcut>
 </shortcuts>

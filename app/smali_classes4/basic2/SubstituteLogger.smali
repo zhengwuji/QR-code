@@ -430,7 +430,7 @@
 
     .line 11
     .line 12
-    sget-object v0, Lbasic2/NOPLogger;->a:Lbasic2/NOPLogger;
+    const/4 v0, 0x0
 
     .line 13
     .line 14
@@ -571,7 +571,7 @@
 
     .line 2
     .line 3
-    instance-of v0, v0, Lbasic2/NOPLogger;
+    const/4 v0, 0x0
 
     .line 4
     .line 5

@@ -49,7 +49,7 @@
 
     .line 6
     .line 7
-    new-instance v0, Lde/h$a;
+    const/4 v0, 0x0
 
     .line 8
     .line 9

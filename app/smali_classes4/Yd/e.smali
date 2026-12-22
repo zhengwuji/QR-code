@@ -642,7 +642,7 @@
     .line 13
     .line 14
     .line 15
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 16
     if-eqz v2, :cond_0
@@ -828,14 +828,14 @@
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 5
 
     .line 6
     .line 7
     .line 8
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 9
     return-object v0
@@ -2105,7 +2105,7 @@
     .line 4
     .line 5
     .line 6
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 7
     sget-object v1, LYd/e;->f:[Ljava/lang/String;

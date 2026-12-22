@@ -218,7 +218,7 @@
     .line 97
     .line 98
     .line 99
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 100
     new-instance v4, Ljava/lang/StringBuilder;

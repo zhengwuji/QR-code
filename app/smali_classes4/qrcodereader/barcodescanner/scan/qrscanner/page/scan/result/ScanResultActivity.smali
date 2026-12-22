@@ -1266,7 +1266,7 @@
     .line 6
     .line 7
     .line 8
-    move-result v0
+    const/4 v0, 0x0
 
     .line 9
     if-nez v0, :cond_0
@@ -3129,6 +3129,9 @@
     move-result-object p1
 
     .line 156
+    invoke-static {p1}, Lqrfix/ContinuousScanHelper;->shouldSkipHistorySave(Landroid/content/Context;)Z
+    move-result v0
+    if-nez v0, :cond_qrfix_incog1
     invoke-static {p1}, Lqrcodereader/barcodescanner/scan/qrscanner/data/history/b;->g(Landroid/content/Context;)Lqrcodereader/barcodescanner/scan/qrscanner/data/history/b;
 
     .line 157
@@ -3138,6 +3141,7 @@
 
     .line 160
     invoke-virtual {p1, v2}, Lqrcodereader/barcodescanner/scan/qrscanner/data/history/b;->c(Lhe/s;)V
+    :cond_qrfix_incog1
 
     .line 161
     .line 162
@@ -3567,6 +3571,9 @@
     move-result-object v0
 
     .line 146
+    invoke-static {v0}, Lqrfix/ContinuousScanHelper;->shouldSkipHistorySave(Landroid/content/Context;)Z
+    move-result v1
+    if-nez v1, :cond_qrfix_incog2
     invoke-static {v0}, Lqrcodereader/barcodescanner/scan/qrscanner/data/history/b;->g(Landroid/content/Context;)Lqrcodereader/barcodescanner/scan/qrscanner/data/history/b;
 
     .line 147
@@ -3576,6 +3583,7 @@
 
     .line 150
     invoke-virtual {v0, v2}, Lqrcodereader/barcodescanner/scan/qrscanner/data/history/b;->c(Lhe/s;)V
+    :cond_qrfix_incog2
 
     .line 151
     .line 152
@@ -5701,7 +5709,7 @@
     .line 265
     .line 266
     .line 267
-    move-result v0
+    const/4 v0, 0x0
 
     .line 268
     iget-object v1, p0, Lqrcodereader/barcodescanner/scan/qrscanner/page/scan/result/ScanResultActivity;->r:Landroid/widget/LinearLayout;
@@ -5712,7 +5720,7 @@
     .line 271
     .line 272
     .line 273
-    move-result v0
+    const/4 v0, 0x0
 
     .line 274
     if-lez v0, :cond_d
@@ -5757,7 +5765,7 @@
     .line 296
     .line 297
     .line 298
-    move-result v0
+    const/4 v0, 0x0
 
     .line 299
     if-eqz v0, :cond_f
@@ -6006,6 +6014,8 @@
     .line 426
     .line 427
     invoke-direct {p0}, Lqrcodereader/barcodescanner/scan/qrscanner/page/scan/result/ScanResultActivity;->O0()V
+
+    invoke-static {p0}, Lqrfix/ScanResultEnhancer;->enhance(Landroid/app/Activity;)V
 
     .line 428
     .line 429

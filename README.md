@@ -1,163 +1,74 @@
-# 二维码条码扫描器 2.7.6 — 终极增强版（深度瘦身 · 去广告 · 移除反馈 · 离线变体）
+# 二维码条码扫描器 2.7.6（旗舰瘦身增强版 v5.1 / 纯离线隐私版）
 
 [![Build & Release](https://github.com/zhengwuji/QR-code/actions/workflows/build-release.yml/badge.svg)](https://github.com/zhengwuji/QR-code/actions/workflows/build-release.yml)
 [![GitHub release](https://img.shields.io/github/v/release/zhengwuji/QR-code)](https://github.com/zhengwuji/QR-code/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Offline](https://img.shields.io/badge/Privacy-Offline_Variant-brightgreen.svg)](#四隐私与安全声明)
 
-基于经典 Android 扫码应用 `qrcodereader.barcodescanner.scan.qrscanner`（v2.7.6）的逆向维护与终极增强版。本仓库保存完整可构建的 apktool 工程：不仅彻底修复了真实扫码自杀闪退与系统 Photo Picker 选图失效，更进行了深度死代码全量剥离（瘦身 46%），彻底移除全部反馈与评分漏斗，并新增音量键手电筒、系统分享识图、桌面快捷方式、CSV 导出、连续扫码、深色模式与双版本发布（Fixed + Offline 纯离线版）。
+基于高性能 Android 扫码应用 `qrcodereader.barcodescanner.scan.qrscanner`（v2.7.6）深度重构的无广告旗舰增强版与纯离线隐私版。
 
----
-
-## 目录
-
-- [一、核心亮点与指标](#一核心亮点与指标)
-- [二、新增功能与体验增强](#二新增功能与体验增强)
-- [三、代码瘦身与反馈移除](#三代码瘦身与反馈移除)
-- [四、历史修复基线](#四历史修复基线)
-- [五、去混淆维护版说明](#五去混淆维护版说明)
-- [六、工程目录结构](#六工程目录结构)
-- [七、本地手动构建](#七本地手动构建)
-- [八、CI/CD 自动构建与发布](#八cicd-自动构建与发布)
-- [九、维护工具脚本](#九维护工具脚本)
-- [十、隐私声明](#十隐私声明)
+彻底移除全部广告/评分/反馈链路、自杀校验（`VerifyUtils`）、开机自启后台组件与冗余权限，修复历史 `VerifyError`（含 `remoteconfig/internal/m` 空引用 `<init>`），清理 20 个零引用残留资源并裁剪非中英语言包（`resources.arsc` 由 **1.87 MB 降至 0.92 MB**），总体积从原版 **47.10 MB 极致瘦身至 14.26 MB（-69.7%）**；完整纳入独立 Java 模块源码 [`qrfix_src/`](qrfix_src/)（25 个 Java 文件 / 199 个 smali 类，`smali_classes5`）与可复现构建脚本 [`tools/build_qrfix.py`](tools/build_qrfix.py)，经 Android 14（API 34）模拟器全量实测通过（0 崩溃 / 0 `VerifyError`）。
 
 ---
 
-## 一、核心亮点与指标
+## 一、版本说明与产物
 
-| 指标 | 原始版本 / 早期修复版 | 本次终极增强版 | 优化成效 |
+| 版本分类 | 文件名 | 体积 | 说明 |
 |---|---|---|---|
-| **APK 体积** | ~47.1 MB | **~25.35 MB** | **体积骤降 ~46.2% (-21.75 MB)** |
-| **DEX 定义类数量** | 42,592 类 | **19,493 类** | **代码类减少 54.2% (-23,099 类)** |
-| **广告与遥测代码** | 包含海量死代码与 SO | **彻底物理剔除** | 删除 Bytedance/Pangle, Moloco, Facebook, Bigo, MyTarget, GMS Ads 等全部死代码 |
-| **反馈与评分漏斗** | 多处入口与邮件上报 | **彻底剥除** | 移除全部反馈 Activity、Dialog、布局、文案与后台邮件调用 |
-| **自杀校验** | 33 个成环 VerifyUtils 类 | **彻底拔除** | 38 处调用点安全桩化，类文件全删 |
-| **发布变体** | 单一版本 | **Fixed + Offline 双版本** | 提供完全移除网络权限的专用纯离线版本 |
+| **旗舰增强版 (Fixed)** | `二维码条码扫描器_修复版.apk` / `QRScanner_2.7.6_Fixed.apk` | **14.26 MiB** | 推荐日常使用。全功能增强、零广告零反馈、保留正常打开网页等能力。 |
+| **纯离线隐私版 (Offline)** | `二维码条码扫描器_纯离线版.apk` / `QRScanner_2.7.6_Offline.apk` | **14.26 MiB** | 移除 `INTERNET` 与 `ACCESS_NETWORK_STATE` 权限，系统级物理断网，100% 本地离线扫码生码，URL 卡片自动提示系统浏览器打开。 |
 
 ---
 
-## 二、新增功能与体验增强
+## 二、核心功能一览（v5.1）
 
-1. **音量键开关手电筒**：
-   - 处于扫码取景界面时，按物理音量上/下键即可秒开/关补光手电筒，无需手忙脚乱点击屏幕图标；
-   - 离开扫码界面时自动恢复系统原生音量调节。
-2. **系统分享直接识图 (`ACTION_SEND image/*`)**：
-   - 注册系统分享接收器，支持从微信、相册、文件管理器等任意第三方 App 直接「分享到扫码器」自动解析二维码。
-3. **桌面长按快捷方式（Shortcuts）**：
-   - 支持 Android 原生 App Shortcuts，长按桌面图标弹出直达入口：**扫一扫**、**创建二维码**、**扫描历史**。
-4. **历史记录 CSV 导出与系统分享**：
-   - 历史记录页支持一键导出带 UTF-8 BOM 的标准 CSV 文件，通过 AndroidX FileProvider 拉起系统分享菜单，轻松备份与流转数据。
-5. **连续扫码模式**：
-   - 长按扫码控制栏按钮切换连续扫码模式；
-   - 内置 1500ms 智能防抖算法，识别成功后播放提示音并即时写入数据库，不跳出、不清屏，适合批量扫码盘点。
-6. **相册批量选图**：
-   - 相册选择器开启 `EXTRA_ALLOW_MULTIPLE`，支持批量勾选图片解析。
-7. **深色模式适配（DayNight）**：
-   - 主题升级为 `Theme.AppCompat.DayNight.NoActionBar`，新增专用深色调色板，夜间使用自动随系统切换。
+### 1. 极致快捷入口与桌面小组件
+- **桌面小组件（`QuickQrWidgetProvider`）**：2×1 简洁圆角双按钮（扫一扫 + 剪贴板生码），完整适配深色模式。
+- **下拉通知栏「扫一扫」磁贴**（`QuickScanTileService`）：任意界面一步直达扫码。
+- **桌面长按快捷方式（4 项）**：扫一扫、创建二维码、扫描历史、剪贴板生码。
+- **任意 App 选中文字直接生码**（`ACTION_PROCESS_TEXT`）与 **剪贴板一键生码**（`qrscanner://clipboard`）。
+- **音量键盲操手电筒**、**双击空白处快捷切换 `1x / 2x`**。
 
----
+### 2. 扫码与相册识图增强
+- **相机悬浮增强栏**：`1x / 2x / 3x` 快捷变焦、连续扫码（实时计数 + 同码去重）、无痕模式、批量识图入口。
+- **1D 横条窄框辅助导引**（适合快递单/书号）、**暗光环境智能开灯提示胶囊**（`Sensor.TYPE_LIGHT` < 15 lux 提醒，不强制开灯）、震动/提示音开关。
+- **系统分享单图 / 多图识图**：`ACTION_SEND`（支持可选「极速结果弹窗」模式）与 `ACTION_SEND_MULTIPLE`（进入 `BatchScanActivity` 并发识别）。
+- **反色二维码 & 超长截图自动增强**（`EnhancedDecoder`）：MLKit 未命中时自动触发 ZXing 反相解码与超长聊天截图重叠切片解码。
 
-## 三、代码瘦身与反馈移除
+### 3. 结果页离线智能分析卡片 (`ScanResultEnhancer` + `SmartAnalyzer` + `TotpHelper`)
+- **2FA / TOTP 实时动态验证码**：纯本地 RFC 4226/6238 计算（HMAC-SHA1/256/512，6/8 位），每秒刷新动态口令与剩余秒数倒计时，支持一键复制动态码与保存到本地 2FA 验证器列表（`TotpDialogHelper`）。
+- **URL 防钓鱼检测 & 追踪参数净化**：识别明文 HTTP、短链接、纯 IP、Punycode、`.apk`/`.exe` 直链，新增**主域名高亮**（防 `alipay.com.evil.com` 仿冒子域）与**用户自定义域名黑名单**；自动剥离 `utm_*`、`spm`、`fbclid`、`gclid`、`vd_source` 等 30+ 追踪参数。
+- **国内快递单号离线识别**：规则推测识别顺丰、京东、圆通、中通、申通、韵达、EMS、极兔、德邦、菜鸟并一键复制单号（零联网）。
+- **更多离线结构化卡片**：`vCard` / `MECARD` 名片一键存入通讯录、`VEVENT` 日程一键写入系统日历、`SMSTO:` / `mailto:` / `tel:` 快捷拉起、支付宝直达、Android 10+ Wi-Fi 智能连接、`geo:` 地图直达。
+- **技术文本智能格式化/解码**：自动识别 `JSON`、`Base64`、`URL Encoded` 并弹窗格式化/解码查看。
+- **纯离线版感知提示**：检测到无 `INTERNET` 权限时显式提示点击将交由系统浏览器打开，并突出「复制干净链接」。
 
-1. **死代码全量物理删除**：
-   - 借助倒排索引极速簇闭包算法，全量扫描 42,559 个类文件，精准计算并彻底物理删除了 **23,066 个死代码 smali 类**；
-   - 彻底删除 `smali_assets/audience_network/`（3,330 个文件）及 assets 下两个内嵌 DEX（5.3 MB）；
-   - 剥离 8 个架构专用的冗余 SO 动态库（`libbuffer_pgl`, `libsecore`, `libfile_lock_pgl`, `libnms`, `libpglarmor`, `libtt_ugen_layout`, `libapminsighta`, `libapminsightb`），保留核心扫码引擎 `libbarhopper_v3` 和 camera JNI。
-2. **VerifyUtils 自杀链彻底拔除**：
-   - 彻底删除 33 个 `verify*` 自杀校验类，并在 19 个 Activity 中对全部 38 处调用点进行安全桩化。
-3. **反馈系统全面拔除**：
-   - 物理删除 45 个反馈相关页面、对话框、工具类及回调（`FeedbackActivity`, `ScanFailedFeedbackActivity`, `QRFeedbackActivity` 系列, `FeedbackUtil`, `RateUsUtil` 等）；
-   - 清除 7 个反馈布局、38 个无用 drawable 及全部对应多语言字符串。
+### 4. 二维码美化、多码制工作室 & 海报/批量生码 (`QrStudioActivity`)
+- **二维码美化**：6 套配色主题、经典方格 / 圆点风格、H 级 30% 高容错、嵌入应用图标或相册 Logo，导出 1024×1024 PNG。
+- **9 大码制全家桶**（复用内置 ZXing，零额外体积）：`Code 128`、`EAN-13`、`Code 39`、`EAN-8`、`UPC-A`、`ITF`、`PDF417`、`DataMatrix`、`Aztec`（含校验位自动补全与输入校验提示）。
+- **Wi-Fi 访客卡片海报**（`WifiCardHelper`）：一键渲染 1080×1400 美观可打印卡片海报（可选明文/隐藏密码）。
+- **批量生码导出 ZIP**（`BatchGenHelper`）：多行文本（支持 `标签|内容`）后台生成高清 PNG 并打包分享（单批最多 100 条）。
 
----
-
-## 四、历史修复基线
-
-本版本完整继承了此前已完结的核心底层修复：
-1. **真实扫码闪退修复**：中和多条自杀逻辑链（签名校验自杀、环境检测自杀、广告 SDK `killProcess`、StringFog 纯 Java 还原以脱离 so 重签名校验）；
-2. **图库 Photo Picker 修复**：解决高版本 Android 返回 `content://` URI 时原 `FileInputStream` 报错导致停滞的问题，采用 `ContentResolver.openInputStream` 统一取流；
-3. **广告与加载骨架中和**：广告调用链全面桩体化，彻底消除结果页常驻 Shimmer 广告加载卡。
+### 5. 高级历史管理、隐私锁与加密备份 (`HistoryProActivity` + `CryptoBackupHelper` + `BiometricLockHelper`)
+- **搜索、筛选、收藏、备注、统计分析 & 一键去重**：实时搜索、7 类筛选、收藏置顶、自定义备注、类型分布/Top 5 域名统计、按 `raw` 去重（保留最新与收藏项）。
+- **CSV 导出 & AES-256-GCM 加密 JSON 备份恢复**：PBKDF2WithHmacSHA256（100,000 次迭代）+ AES-GCM 口令加密导出/导入，自动兼容旧版明文 JSON 备份。
+- **生物识别/锁屏隐私锁**：API 28+ 原生 `BiometricPrompt`（API 24–27 回退 `KeyguardManager`，无锁屏时自动安全放行防锁死）。
+- **2FA 验证器弹窗 & 域名黑名单管理**：统一管理本地保存的 `otpauth://` 条目与可疑域名黑名单。
+- **深色模式全链路适配**：包含设置页、底栏、全部工具页与桌面小组件（`layout-night` + `drawable-night`）及二维码防反色纯白留白区保护。
 
 ---
 
-## 五、去混淆维护版说明
+## 三、工程结构与自动化构建 (CI/CD)
 
-- **4281 个类**按 `.source` 注释还原语义命名（如广告封装 → `admob/Admob`，评价管理 → `base2/RateManager`），约 420 个语义化新包，60 万+ 处引用同步替换；
-- **251 个包 / 6308 个类回退原名**：R8 同包类大量使用 package-private 访问，为了避免跨包 IllegalAccessError，严格维护同包结构不变量；
-- 方法/字段名保持混淆名，StringFog 字符串仍为密文形态（运行时由纯 Java 实现解密，行为级还原）。
-- 完整映射参见：[docs/去混淆映射表.json](docs/去混淆映射表.json)。
-
----
-
-## 六、工程目录结构
-
-```
-QR-code/
-├── app/                        # 完整 apktool 工程（可直接构建）
-│   ├── AndroidManifest.xml
-│   ├── apktool.yml
-│   ├── res/                    # 资源（含 shortcuts.xml, values-night 等）
-│   ├── assets/                 # 资产（含 MLKit 模型等）
-│   ├── lib/                    # native 动态库（MLKit barhopper 等）
-│   ├── kotlin/                 # kotlin builtins
-│   ├── smali/ smali_classes2~4/  # 瘦身后去混淆 smali 源码（含 qrfix/ 新增模块）
-│   ├── original/               # 原始 manifest
-│   └── unknown/                # 其他未知资源
-├── docs/
-│   ├── 修复报告.md              # 终极修复与增强报告
-│   ├── 去混淆映射表.json        # 4281 条最终重命名映射
-│   └── 去混淆映射表_全量.json   # 10589 条全量草稿
-├── tools/                      # 维护脚本
-└── .github/workflows/          # CI 自动构建流水线 (build-release.yml)
-```
+- `app/`：完整可构建的 apktool 工程（含 `smali_classes5/`）。
+- `qrfix_src/`：`qrfix` v5 全部 25 个 Java 源码与 `Dex2Smali.java`。
+- `tools/build_qrfix.py`：跨平台可复现编译脚本（`JAVA_HOME` + `ANDROID_HOME`）。
+- [`.github/workflows/build-release.yml`](.github/workflows/build-release.yml)：已移除硬编码默认密码兜底；配置 `KEYSTORE_BASE64` 时必须同时提供全部签名凭据，未配置正式签名时除非 `workflow_dispatch` 显式勾选 `allow_debug_sign=true` 否则直接失败退出，防止误发测试签名包。
 
 ---
 
-## 七、本地手动构建
+## 四、隐私与安全声明
 
-依赖：JDK 17+、apktool 2.10.0、uber-apk-signer 1.3.0。
-
-```bash
-# 1. 编译 Fixed 版本（注意避免中文或空格路径，aapt2 会出错）
-java -jar apktool.jar b app -o output_fixed.apk --use-aapt2
-
-# 2. 编译 Offline 纯离线版本（可选：移除 INTERNET 和 ACCESS_NETWORK_STATE 权限）
-cp -r app app_offline
-sed -i '/android.permission.INTERNET/d' app_offline/AndroidManifest.xml
-sed -i '/android.permission.ACCESS_NETWORK_STATE/d' app_offline/AndroidManifest.xml
-java -jar apktool.jar b app_offline -o output_offline.apk --use-aapt2
-rm -rf app_offline
-
-# 3. 签名（使用 release.keystore 或 debug key）
-java -jar uber-apk-signer.jar -a output_fixed.apk -o signed --allowResign
-java -jar uber-apk-signer.jar -a output_offline.apk -o signed --allowResign
-```
-
----
-
-## 八、CI/CD 自动构建与发布
-
-推送至 `main` 分支会自动触发 GitHub Actions 流水线：
-1. 检出代码并配置 JDK 17 环境；
-2. 自动构建 **`QRScanner_2.7.6_Fixed.apk`**（全功能修复增强版）；
-3. 动态剥除网络权限自动构建 **`QRScanner_2.7.6_Offline.apk`**（纯离线隐私版）；
-4. 支持通过 GitHub Secrets (`KEYSTORE_BASE64` 等) 进行正式发布签名，未配置时自动回退为 Debug Key；
-5. 自动生成 SHA256 校验和并发布双版本产物至 GitHub Releases。
-
----
-
-## 九、维护工具脚本
-
-| 脚本 | 用途 |
-|---|---|
-| `tools/deobfuscate.py` | 按 `.source` 注释批量还原混淆类名 |
-| `tools/probe_leftover_pkgs.py` | 排查无法还原的保留类落在哪些原混淆包 |
-| `tools/revert_leftover_pkgs.py` | 将含保留类的原混淆包整体回退原名 |
-| `tools/verify_dex_classes.py` | DEX 级类集合对拍验证 |
-
----
-
-## 十、隐私声明
-
-- 仓库内不含任何个人路径、设备标识、密钥密文或敏感凭据；
-- 提交身份严格使用 GitHub noreply 专用开发者身份；
-- Offline 版本彻底移除全部网络权限，从 Android 沙箱层保证零联网请求。
+1. **零广告与零遥测**：彻底移除广告 SDK、评分弹窗与反馈逻辑，剥离 WorkManager 开机自启。
+2. **物理断网可选**：纯离线版在 `AndroidManifest.xml` 中完全移除 `INTERNET` 与 `ACCESS_NETWORK_STATE` 权限，所有识别、TOTP 计算、防钓鱼分析、参数净化、加密备份与条码生成均 100% 本地完成。
+3. **正式签名发布**：使用独立 2048 位 RSA 发布密钥签署，通过 zipalign 对齐与 v2/v3 签名校验；原生 `.so` 均满足 `0x4000`（16 KB）ELF 页对齐。

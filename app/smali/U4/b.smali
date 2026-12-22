@@ -307,7 +307,7 @@
     .line 31
     .line 32
     .line 33
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 34
     if-eqz v3, :cond_0
@@ -318,21 +318,21 @@
     .line 37
     .line 38
     .line 39
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 40
 
     .line 41
     .line 42
     .line 43
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 44
 
     .line 45
     .line 46
     .line 47
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 48
     invoke-static {v3, v4}, LS4/b;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
@@ -360,14 +360,14 @@
     .line 60
     .line 61
     .line 62
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 63
 
     .line 64
     .line 65
     .line 66
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 67
     invoke-static {v3, v2}, LS4/b;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
@@ -449,7 +449,7 @@
     .line 104
     .line 105
     .line 106
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 107
     if-eqz v3, :cond_2
@@ -460,21 +460,21 @@
     .line 110
     .line 111
     .line 112
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 113
 
     .line 114
     .line 115
     .line 116
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 117
 
     .line 118
     .line 119
     .line 120
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 121
     invoke-static {v3, v4}, LS4/b;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
@@ -502,14 +502,14 @@
     .line 133
     .line 134
     .line 135
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 136
 
     .line 137
     .line 138
     .line 139
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 140
     invoke-static {v3, v2}, LS4/b;->a(Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
@@ -762,7 +762,7 @@
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 5
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -781,7 +781,7 @@
     .line 12
     .line 13
     .line 14
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 15
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -804,14 +804,14 @@
     .line 23
     .line 24
     .line 25
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 26
 
     .line 27
     .line 28
     .line 29
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 30
     invoke-static {v0, p1}, LS4/b;->b(Ljava/lang/String;Ljava/lang/String;)J
@@ -1258,7 +1258,7 @@
 
     .line 8
 
-    move-result-object v0
+    const/4 v0, 0x0
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -1267,7 +1267,7 @@
     if-nez v0, :cond_1
 
 
-    move-result-object v0
+    const/4 v0, 0x0
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -1282,10 +1282,10 @@
     new-instance v0, Ljava/io/File;
 
 
-    move-result-object v1
+    const/4 v1, 0x0
 
 
-    move-result-object p1
+    const/4 p1, 0x0
 
     invoke-direct {v0, v1, p1}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 

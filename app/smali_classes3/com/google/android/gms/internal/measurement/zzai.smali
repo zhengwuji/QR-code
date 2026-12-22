@@ -493,7 +493,7 @@
     .line 72
     .line 73
     .line 74
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 75
     :goto_0

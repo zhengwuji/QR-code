@@ -1000,7 +1000,7 @@
     .line 52
     .line 53
     .line 54
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 55
 
@@ -1112,14 +1112,14 @@
     .line 34
     .line 35
     .line 36
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 37
 
     .line 38
     .line 39
     .line 40
-    move-result v1
+    const/4 v1, 0x0
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1158,7 +1158,7 @@
     .line 54
     .line 55
     :goto_0
-    new-instance v1, Lde/h;
+    const/4 v1, 0x0
 
     .line 56
     .line 57
@@ -2889,14 +2889,14 @@
     .line 8
     .line 9
     .line 10
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 11
 
     .line 12
     .line 13
     .line 14
-    move-result p1
+    const/4 p1, 0x0
 
     .line 15
     if-eqz p1, :cond_0
@@ -2907,7 +2907,7 @@
     .line 18
     .line 19
     .line 20
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 21
 
@@ -3122,14 +3122,14 @@
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 5
 
     .line 6
     .line 7
     .line 8
-    move-result v0
+    const/4 v0, 0x0
 
     .line 9
     if-nez v0, :cond_0
@@ -4360,6 +4360,15 @@
     .line 70
     .line 71
     :try_start_0
+    invoke-static {p0, p3}, Lqrfix/MainIntentHandler;->handleGalleryMultiResult(Landroid/app/Activity;Landroid/content/Intent;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_qrfix_single_gallery
+
+    return-void
+
+    :cond_qrfix_single_gallery
     invoke-virtual {p3}, Landroid/content/Intent;->getClipData()Landroid/content/ClipData;
 
     move-result-object v0
@@ -4767,7 +4776,7 @@
     .line 5
     .line 6
     .line 7
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 8
 
@@ -5037,7 +5046,7 @@
     .line 73
     .line 74
     .line 75
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 76
 
@@ -5049,7 +5058,7 @@
     .line 80
     .line 81
     .line 82
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 83
 
@@ -5072,14 +5081,14 @@
     .line 93
     .line 94
     .line 95
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 96
 
     .line 97
     .line 98
     .line 99
-    move-result v2
+    const/4 v2, 0x0
 
     .line 100
     if-eqz v2, :cond_4
@@ -5133,7 +5142,7 @@
     .line 124
     .line 125
     .line 126
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 127
 
@@ -5286,7 +5295,7 @@
     .line 201
     .line 202
     .line 203
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 204
 
@@ -5723,7 +5732,7 @@
     .line 48
     .line 49
     .line 50
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 51
     new-instance v1, Loe/e;
@@ -5743,7 +5752,7 @@
     .line 60
     .line 61
     .line 62
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 63
 
@@ -5803,120 +5812,9 @@
 .end method
 
 .method private handleCustomIntent(Landroid/content/Intent;)V
-    .locals 4
+    .locals 0
 
-    if-nez p1, :cond_exit
+    invoke-static {p0, p1}, Lqrfix/MainIntentHandler;->handleIntent(Landroid/app/Activity;Landroid/content/Intent;)V
 
-    :try_start_custom
-    invoke-virtual {p1}, Landroid/content/Intent;->getAction()Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "android.intent.action.SEND"
-
-    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_check_shortcut
-
-    const-string v0, "android.intent.extra.STREAM"
-
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/net/Uri;
-
-    if-nez v0, :cond_have_uri
-
-    invoke-virtual {p1}, Landroid/content/Intent;->getData()Landroid/net/Uri;
-
-    move-result-object v0
-
-    :cond_have_uri
-    if-eqz v0, :cond_clear_send
-
-    invoke-static {p0, v0}, Lqrcodereader/barcodescanner/scan/qrscanner/base/BaseFileProvider;->l(Landroid/content/Context;Landroid/net/Uri;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_clear_send
-
-    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
-    move-result-object v0
-
-    invoke-static {p0, v0}, Lqrcodereader/barcodescanner/scan/qrscanner/page/scan/ScanAlbumActivity;->k0(Landroid/content/Context;Landroid/net/Uri;)V
-
-    :cond_clear_send
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
-
-    :cond_check_shortcut
-    const-string v0, "qr_tab"
-
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_exit
-
-    const-string v2, "1"
-
-    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_tab_2
-
-    const/4 v2, 0x1
-
-    invoke-virtual {p0, v2}, Lqrcodereader/barcodescanner/scan/qrscanner/page/MainActivity;->M0(I)V
-
-    goto :cond_clear_tab
-
-    :cond_tab_2
-    const-string v2, "2"
-
-    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_tab_4
-
-    const/4 v2, 0x2
-
-    invoke-virtual {p0, v2}, Lqrcodereader/barcodescanner/scan/qrscanner/page/MainActivity;->M0(I)V
-
-    goto :cond_clear_tab
-
-    :cond_tab_4
-    const-string v2, "4"
-
-    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_clear_tab
-
-    const/4 v1, 0x4
-
-    invoke-virtual {p0, v1}, Lqrcodereader/barcodescanner/scan/qrscanner/page/MainActivity;->M0(I)V
-
-    :cond_clear_tab
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->removeExtra(Ljava/lang/String;)V
-    :try_end_custom
-    .catch Ljava/lang/Exception; {:try_start_custom .. :try_end_custom} :catch_custom
-
-    goto :cond_exit
-
-    :catch_custom
-    :cond_exit
     return-void
 .end method

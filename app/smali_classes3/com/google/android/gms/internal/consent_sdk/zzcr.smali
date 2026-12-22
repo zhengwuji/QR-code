@@ -333,7 +333,6 @@
     move-result-object v5
 
     .line 44
-    check-cast v5, Lcom/google/android/gms/internal/consent_sdk/zzif;
 
     .line 45
     .line 46
@@ -883,7 +882,7 @@
 
     .line 60
     .line 61
-    new-instance p2, Lcom/google/android/gms/internal/consent_sdk/zzcq;
+    const/4 p2, 0x0
 
     .line 62
     .line 63

@@ -189,10 +189,10 @@
     .line 5
     .line 6
     .line 7
-    move-result-object p0
+    const/4 p0, 0x0
 
     .line 8
-    new-instance v0, Lcom/google/android/datatransport/cct/a;
+    const/4 v0, 0x0
 
     .line 9
     .line 10
@@ -212,7 +212,7 @@
     .line 18
     .line 19
     .line 20
-    move-result-object p0
+    const/4 p0, 0x0
 
     .line 21
     const-string v0, "json"

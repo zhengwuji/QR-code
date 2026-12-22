@@ -149,7 +149,6 @@
     .line 4
     .line 5
     .line 6
-    check-cast p1, Lorg/bouncycastle/jsse/BCSSLSocket;
 
     .line 7
     .line 8
@@ -253,7 +252,6 @@
 
     .line 16
     .line 17
-    check-cast p1, Lorg/bouncycastle/jsse/BCSSLSocket;
 
     .line 18
     .line 19

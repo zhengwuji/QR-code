@@ -73,7 +73,7 @@
 
     .line 20
     .line 21
-    sget-object v0, Lm7/A$b;->b:Lm7/A$b;
+    const/4 v0, 0x0
 
     .line 22
     .line 23
@@ -90,7 +90,7 @@
     .locals 8
 
     .line 1
-    new-instance v0, Lm7/A;
+    const/4 v0, 0x0
 
     .line 2
     .line 3

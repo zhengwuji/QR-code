@@ -131,7 +131,7 @@
     .line 13
     .line 14
     .line 15
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 16
     new-instance v1, Ljava/lang/StringBuilder;
@@ -212,7 +212,7 @@
     .line 13
     .line 14
     .line 15
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 16
     new-instance v1, Ljava/lang/StringBuilder;
@@ -508,7 +508,7 @@
     .line 64
     .line 65
     .line 66
-    move-result-object p3
+    const/4 p3, 0x0
 
     .line 67
 
@@ -538,7 +538,7 @@
     .line 76
     .line 77
     .line 78
-    move-result-object p3
+    const/4 p3, 0x0
 
     .line 79
     :try_end_3
@@ -586,7 +586,7 @@
     .line 96
     .line 97
     .line 98
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 99
 
@@ -899,7 +899,7 @@
     .line 93
     .line 94
     .line 95
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 96
 
@@ -955,7 +955,7 @@
     .line 7
     .line 8
     .line 9
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 10
     new-instance v4, Ljava/lang/StringBuilder;
@@ -1048,7 +1048,7 @@
     .line 53
     .line 54
     .line 55
-    move-result-object v5
+    const/4 v5, 0x0
 
     .line 56
     new-instance v7, Ljava/lang/StringBuilder;

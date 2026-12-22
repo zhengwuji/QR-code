@@ -425,7 +425,7 @@
     .line 159
     .line 160
     .line 161
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 162
     invoke-static {p1}, Lbitmap3/Analytics;->f(Ljava/lang/String;)Ljava/lang/String;

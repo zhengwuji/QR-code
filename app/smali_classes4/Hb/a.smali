@@ -467,14 +467,14 @@
     .line 10
     .line 11
     .line 12
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 13
 
     .line 14
     .line 15
     .line 16
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 17
     invoke-interface {v0}, Ly9/l;->a()J
@@ -501,14 +501,14 @@
     .line 28
     .line 29
     .line 30
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 31
 
     .line 32
     .line 33
     .line 34
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 35
     invoke-interface {v0}, Ly9/l;->b()I

@@ -329,14 +329,14 @@
     .line 29
     .line 30
     .line 31
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 32
 
     .line 33
     .line 34
     .line 35
-    move-result-object v3
+    const/4 v3, 0x0
 
     .line 36
     goto :goto_0

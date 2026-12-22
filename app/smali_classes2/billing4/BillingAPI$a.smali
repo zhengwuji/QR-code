@@ -342,7 +342,7 @@
     .line 146
     .line 147
     .line 148
-    move-result-object v4
+    const/4 v4, 0x0
 
     .line 149
     iget-object v5, p0, Lbilling4/BillingAPI$a;->a:Landroid/content/Context;
@@ -507,7 +507,7 @@
     .line 228
     .line 229
     .line 230
-    move-result-object v6
+    const/4 v6, 0x0
 
     .line 231
     iget-object v7, p0, Lbilling4/BillingAPI$a;->a:Landroid/content/Context;
@@ -773,7 +773,7 @@
     .line 342
     .line 343
     .line 344
-    move-result-object v6
+    const/4 v6, 0x0
 
     .line 345
     iget-object v7, p0, Lbilling4/BillingAPI$a;->a:Landroid/content/Context;

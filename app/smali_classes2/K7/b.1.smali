@@ -256,7 +256,7 @@
     .line 2
     .line 3
     .line 4
-    move-result v0
+    const/4 v0, 0x0
 
     .line 5
     return v0
@@ -293,7 +293,7 @@
     .line 13
     .line 14
     .line 15
-    move-result p1
+    const/4 p1, 0x0
 
     .line 16
     return p1
@@ -307,7 +307,7 @@
     .line 19
     .line 20
     .line 21
-    move-result p1
+    const/4 p1, 0x0
 
     .line 22
     return p1
@@ -344,7 +344,7 @@
     .line 2
     .line 3
     .line 4
-    move-result p3
+    const/4 p3, 0x0
 
     .line 5
     if-nez p3, :cond_4
@@ -384,7 +384,7 @@
     .line 23
     .line 24
     .line 25
-    move-result-object p3
+    const/4 p3, 0x0
 
     .line 26
     iget-object p4, p0, Lk7/b;->n:Ldecoder3/DecoderInputBuffer;
@@ -398,7 +398,7 @@
     .line 30
     .line 31
     .line 32
-    move-result p3
+    const/4 p3, 0x0
 
     .line 33
     const/4 p4, -0x4

@@ -37,7 +37,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lmetadata/Metadata$a;
+    const/4 v0, 0x0
 
     .line 2
     .line 3

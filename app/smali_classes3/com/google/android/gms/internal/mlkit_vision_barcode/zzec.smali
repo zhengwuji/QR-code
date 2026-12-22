@@ -13,7 +13,7 @@
     .line 2
     .line 3
     .line 4
-    move-result v0
+    const/4 v0, 0x0
 
     .line 5
     if-eqz v0, :cond_1

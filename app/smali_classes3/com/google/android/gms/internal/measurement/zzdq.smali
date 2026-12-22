@@ -649,18 +649,18 @@
     .line 22
     :try_start_0
 
-    move-result-object v1
+    const/4 v1, 0x0
 
     .line 23
     const-string v2, "google_app_id"
 
     .line 24
-    new-instance v3, LZ7/m;
+    const/4 v3, 0x0
 
 
     .line 25
 
-    move-result-object p0
+    const/4 p0, 0x0
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1188,7 +1188,7 @@
     .locals 2
 
     .line 78
-    new-instance v0, Lcom/google/android/gms/internal/measurement/zzdq$zzc;
+    const/4 v0, 0x0
 
 
     .line 79
@@ -1297,7 +1297,7 @@
 
     .line 66
     :cond_1
-    new-instance v1, Lcom/google/android/gms/internal/measurement/zzdq$zzb;
+    const/4 v1, 0x0
 
 
     .line 67

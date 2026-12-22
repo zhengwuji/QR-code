@@ -1384,7 +1384,7 @@
     .line 461
     .line 462
     .line 463
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 464
     :try_end_1
@@ -1486,7 +1486,7 @@
     .line 511
     .line 512
     .line 513
-    move-result-object p1
+    const/4 p1, 0x0
 
     .line 514
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;

@@ -228,7 +228,7 @@
     .line 56
     .line 57
     .line 58
-    move-result-object p2
+    const/4 p2, 0x0
 
     .line 59
     const-string v0, "Firebase"
@@ -303,7 +303,7 @@
     move-result-object v0
 
     .line 97
-    new-instance v2, Lcom/google/firebase/FirebaseCommonRegistrar;
+    const/4 v2, 0x0
 
     .line 98
     .line 99
@@ -315,10 +315,10 @@
     .line 103
     .line 104
     .line 105
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 106
-    new-instance v2, Lcom/google/firebase/concurrent/ExecutorsRegistrar;
+    const/4 v2, 0x0
 
     .line 107
     .line 108
@@ -330,7 +330,7 @@
     .line 112
     .line 113
     .line 114
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 115
     const-class v2, Landroid/content/Context;
@@ -438,7 +438,7 @@
     .line 167
     .line 168
     .line 169
-    move-result v0
+    const/4 v0, 0x0
 
     .line 170
     if-eqz v0, :cond_0

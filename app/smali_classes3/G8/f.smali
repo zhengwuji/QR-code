@@ -27,14 +27,14 @@
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    const/4 p0, 0x0
 
     .line 5
 
     .line 6
     .line 7
     .line 8
-    move-result-object p0
+    const/4 p0, 0x0
 
     .line 9
     return-object p0
@@ -60,14 +60,14 @@
     .line 2
     .line 3
     .line 4
-    move-result-object p0
+    const/4 p0, 0x0
 
     .line 5
 
     .line 6
     .line 7
     .line 8
-    move-result-object v0
+    const/4 v0, 0x0
 
     .line 9
     iget-object v0, v0, Lcom/google/android/gms/internal/consent_sdk/zzcr;->zzb:Ljava/util/concurrent/atomic/AtomicReference;
@@ -111,7 +111,7 @@
     .line 29
     .line 30
     .line 31
-    move-result-object p0
+    const/4 p0, 0x0
 
     .line 32
     const/4 v0, 0x0

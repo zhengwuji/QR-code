@@ -10,7 +10,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, LTa/b;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -25,7 +25,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, LTa/c;
+    const/4 v0, 0x0
 
     .line 2
     .line 3

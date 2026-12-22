@@ -64,7 +64,7 @@
     .locals 8
 
     .line 1
-    new-instance v0, LLa/b;
+    const/4 v0, 0x0
 
     .line 2
     .line 3

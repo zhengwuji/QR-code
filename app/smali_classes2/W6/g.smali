@@ -226,7 +226,7 @@
 
     .line 50
     .line 51
-    new-instance p1, Li7/i;
+    const/4 p1, 0x0
 
     .line 52
     .line 53
@@ -254,7 +254,7 @@
 
     .line 64
     .line 65
-    new-instance p1, Lw6/g$e;
+    const/4 p1, 0x0
 
     .line 66
     .line 67
@@ -575,7 +575,6 @@
     move-result-object p1
 
     .line 20
-    check-cast p1, Lw6/g$c;
 
     .line 21
     .line 22
@@ -1051,7 +1050,7 @@
 
     .line 124
     .line 125
-    new-instance p1, Lw6/H;
+    const/4 p1, 0x0
 
     .line 126
     .line 127
@@ -1094,7 +1093,7 @@
     .locals 5
 
     .line 1
-    sget-object v0, Ls6/i;->d:Ljava/util/UUID;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -1232,7 +1231,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lw6/n$a;
+    const/4 v0, 0x0
 
     .line 2
     .line 3
@@ -1649,7 +1648,6 @@
     move-result-object v0
 
     .line 15
-    check-cast v0, Lw6/g$c;
 
     .line 16
     .line 17
@@ -1890,7 +1888,6 @@
     move-result-object v0
 
     .line 28
-    check-cast v0, Lw6/g$e;
 
     .line 29
     .line 30
@@ -1914,7 +1911,6 @@
     move-result-object v0
 
     .line 40
-    check-cast v0, Lw6/g$c;
 
     .line 41
     .line 42
@@ -2179,7 +2175,7 @@
     .line 66
     .line 67
     .line 68
-    new-instance p1, Lw6/g$c;
+    const/4 p1, 0x0
 
     .line 69
     .line 70
